@@ -73,6 +73,7 @@ section{--teinte:var(--fond);--accent:var(--canal);--titre:var(--encre);padding:
 #depart{--teinte:#E3F0E5;--accent:#3A8456;--titre:#2C6842}
 #quartier{--teinte:#FCEFD2;--accent:#B0700A;--titre:#8A5600}
 #adresses{--teinte:#F9E2D9;--accent:#C9461D;--titre:#A0381A}
+#activites{--teinte:#E9E6F3;--accent:#6B5AA0;--titre:#4E3F82}
 #urgences{--teinte:#FFFFFF;--accent:#C9461D;--titre:var(--encre)}
 #urgences .urg a,#urgences .bloc{background:#FBEDE7}
 #contact{--teinte:#14323B;--titre:#FFFFFF}
@@ -284,6 +285,7 @@ footer strong{display:block;color:#fff;font-size:16px;margin-bottom:2px}
     <a href="#depart">Départ</a>
     <a href="#quartier">Quartier</a>
     <a href="#adresses">Bonnes adresses</a>
+    <a href="#activites">Activités</a>
     <a href="#urgences">Urgences</a>
     <a href="#contact">Contact</a>
   </div>
@@ -447,6 +449,35 @@ footer strong{display:block;color:#fff;font-size:16px;margin-bottom:2px}
           <div><strong>Esplanade des Belges, Jonquières</strong><small>5 minutes à pied</small></div>
         </div>
       </div>
+      <div class="bloc large" id="voiture">
+        <h3>Stations essence</h3>
+      <div class="lieux" style="margin-top:14px">
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Station-service%20Auchan%2C%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h14M8 7h4v4H8ZM15 12h2a1 1 0 0 1 1 1v4a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg>
+          <span class="lieu-txt"><strong>Station Auchan</strong><small>Centre commercial Auchan, Martigues</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Station-service%20rond-point%20Sainte-Anne%2C%2013500%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h14M8 7h4v4H8ZM15 12h2a1 1 0 0 1 1 1v4a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg>
+          <span class="lieu-txt"><strong>Station du rond-point Sainte-Anne</strong><small>Martigues</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </div>
+        <h3 style="margin-top:24px">Recharge électrique</h3>
+      <div class="lieux" style="margin-top:14px">
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=18%20Quai%20des%20Anglais%2C%2013500%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6Z"/></svg>
+          <span class="lieu-txt"><strong>Quai des Anglais</strong><small>18 Quai des Anglais, 24 kW</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Electra%2C%20All%C3%A9e%20Pablo%20Picasso%2C%2013500%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6Z"/></svg>
+          <span class="lieu-txt"><strong>Electra, recharge rapide</strong><small>Allée Pablo Picasso, jusqu'à 400 kW</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </div>
+        <p class="horaire" style="margin-top:14px">Vérifiez la disponibilité des bornes avant de vous déplacer.</p>
+      </div>
     </div>
   </section>
 
@@ -464,6 +495,135 @@ footer strong{display:block;color:#fff;font-size:16px;margin-bottom:2px}
     <div class="carte" role="tabpanel" id="t-plage" aria-labelledby="b-plage" hidden>
       <p class="muted">Les plus belles plages, à quelques minutes du logement.</p>
       <iframe data-src="https://www.google.com/maps/d/u/0/embed?mid=1xoamd_uq0rHkUJQyay1lhB2PeNYSowM&ehbc=2E312F&noprof=1" title="Carte des plages à proximité" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <section id="activites">
+    <h2>Activités</h2>
+    <p class="intro">Nos idées de sorties à Martigues et aux alentours. Horaires et tarifs à vérifier avant de partir.</p>
+    <div class="bloc">
+      <h3>À Martigues</h3>
+      <div class="lieux" style="margin-top:14px">
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Miroir%20aux%20Oiseaux%2C%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Miroir aux Oiseaux et quartier de l'Île</strong><small>Balade à pied le long des canaux</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Mus%C3%A9e%20Ziem%2C%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Musée Ziem</strong><small>Peinture, entrée gratuite</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Galerie%20de%20l%27Histoire%2C%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Galerie de l'Histoire</strong><small>Martigues, de la préhistoire à nos jours</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Cin%C3%A9math%C3%A8que%20Gnidzaz%2C%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Cinémathèque Gnidzaz</strong><small>L'histoire du cinéma, idéal s'il pleut</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Office%20de%20Tourisme%20de%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Balade en bateau sur les canaux</strong><small>En saison, auprès de l'office de tourisme</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Office%20de%20Tourisme%20de%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Fort de Bouc</strong><small>Visite guidée en bateau, sur réservation à l'office de tourisme</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Parc%20de%20Figuerolles%2C%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Parc de Figuerolles</strong><small>130 ha au bord de l'étang de Berre, avec ferme pédagogique</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Indian%20Forest%2C%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Accrobranche Indian Forest</strong><small>Parcours dans les arbres, au parc de Figuerolles</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </div>
+    </div>
+    <div class="bloc">
+      <h3>Mer et Côte Bleue</h3>
+      <div class="lieux" style="margin-top:14px">
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Office%20de%20Tourisme%20de%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Les calanques en bateau</strong><small>Départ de Martigues, en saison, auprès de l'office de tourisme</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Water%20Sports%2013%2C%20La%20Couronne%2C%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Kayak et paddle</strong><small>Water Sports 13 à La Couronne, en saison</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Port%20de%20Carro%2C%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Plongée à Carro</strong><small>Baptêmes et sorties depuis le port</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Port%20de%20Carro%2C%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Sentier du littoral</strong><small>Randonnée côtière depuis le port de Carro</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Plage%20du%20Cap%20Rousset%2C%20Carry-le-Rouet" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Sentier sous-marin de Carry-le-Rouet</strong><small>Masque et tuba, visites guidées gratuites en juillet et août, sur réservation</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </div>
+    </div>
+    <div class="bloc">
+      <h3>Aux alentours</h3>
+      <div class="lieux" style="margin-top:14px">
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Site%20arch%C3%A9ologique%20de%20Saint-Blaise%2C%20Saint-Mitre-les-Remparts" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Saint-Mitre-les-Remparts</strong><small>Village fortifié et site archéologique de Saint-Blaise</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%89tang%20de%20l%27Olivier%2C%20Istres" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Istres</strong><small>Centre ancien et étang de l'Olivier</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Gare%20de%20Martigues" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Train de la Côte Bleue</strong><small>De Martigues à Marseille par le littoral, horaires sur SNCF Connect</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Miramas-le-Vieux" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Miramas-le-Vieux</strong><small>Village perché avec vue sur l'étang de Berre</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Vieux-Port%2C%20Marseille" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Marseille</strong><small>Vieux-Port, Mucem et Notre-Dame de la Garde</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Cours%20Mirabeau%2C%20Aix-en-Provence" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Aix-en-Provence</strong><small>Cours Mirabeau et vieille ville</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Ar%C3%A8nes%20d%27Arles" target="_blank" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span class="lieu-txt"><strong>Arles et la Camargue</strong><small>Arènes romaines, étangs et flamants roses</small></span>
+          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </div>
+    </div>
+    <div class="bloc" id="office">
+      <h3>Office de tourisme de Martigues</h3>
+      <p class="muted">Quai des Anglais, L'Île, 13500 Martigues</p>
+      <div class="lieux" style="margin-top:14px">
+        <a class="lieu" href="tel:+33442423110"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span class="lieu-txt"><strong>04 42 42 31 10</strong><small>Renseignements et réservations</small></span><span class="lieu-go">Appeler <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
+        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Office%20de%20Tourisme%20de%20Martigues%2C%20Quai%20des%20Anglais" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="lieu-txt"><strong>Itinéraire</strong><small>Quartier de l'Île</small></span><span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
+        <a class="lieu" href="https://www.martigues-tourisme.com/" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span class="lieu-txt"><strong>martigues-tourisme.com</strong><small>Horaires et agenda</small></span><span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
+      </div>
     </div>
   </section>
 
