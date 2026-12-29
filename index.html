@@ -3,764 +3,425 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#14323B">
+<meta name="theme-color" content="#10313B">
 <title>T2 Rue Brescon – Guide de séjour – L'Azur Provençal</title>
-<meta name="description" content="Guide de séjour T2 Rue Brescon, Quartier de l'Île, Martigues : arrivée, stationnement, règles, bonnes adresses et contacts.">
+<meta name="description" content="Guide de séjour T2 Rue Brescon, Martigues : arrivée, restaurants, plages, activités et contacts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --encre:#14323B; --canal:#0F6F7C; --ocre:#EFA20F; --brique:#C9461D;
-  --volet:#8FA3AD; --fond:#F2F5F5; --blanc:#FFFFFF; --trait:#D9E1E3; --doux:#5B7179;
-  --r-l:28px; --r-m:18px; --r-s:12px;
-  --ease:cubic-bezier(.2,.8,.2,1);
-  color-scheme:light;
-}
+:root{--encre:#10313B;--canal:#0E6674;--eau:#E5EFF1;--fond:#F6F9F9;--trait:#D5E0E3;--gris:#546971;--ocre:#F4B23C;--sable:#FDF1DA;--brique:#C4472A;--ease:cubic-bezier(.2,.8,.2,1);color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-variation-settings:'wdth' 100;
-  background:var(--fond);color:var(--encre);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Schibsted Grotesk',system-ui,sans-serif;font-size:17px;line-height:1.5;color:var(--encre);background:var(--fond);padding-bottom:calc(76px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:inherit}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--ocre);outline-offset:3px;border-radius:6px}
+img{display:block;width:100%;height:100%;object-fit:cover;background:var(--eau)}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--canal);outline-offset:3px;border-radius:4px}
 .i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.i-s{width:16px;height:16px}
-.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.l{max-width:1080px;margin:0 auto;padding:0 20px}
+.gris{color:var(--gris)}
+h1{font-size:clamp(44px,11vw,88px);line-height:.95;font-weight:760;letter-spacing:-.04em}
+h2{font-size:clamp(28px,5vw,40px);line-height:1.08;font-weight:720;letter-spacing:-.03em}
+h3{font-size:19px;font-weight:680;letter-spacing:-.01em;line-height:1.25}
 
-/* ---------- Ouverture : les volets ---------- */
-.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;color:#fff;background:var(--encre);perspective:1600px}
-.hero-photo{position:absolute;inset:0;background-size:cover;background-position:var(--cadre,center 35%);transform:scale(1.12);animation:respire 2.6s var(--ease) .5s forwards}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,50,59,.15) 0%,rgba(20,50,59,0) 35%,rgba(20,50,59,.85) 100%)}
-.volet{position:absolute;top:0;bottom:0;width:50.5%;z-index:3;
-  background:
-    repeating-linear-gradient(180deg,rgba(255,255,255,.10) 0 2px,transparent 2px 22px,rgba(0,0,0,.10) 22px 24px),
-    linear-gradient(90deg,#8299A4,#9AAEB7 50%,#8299A4);
-  box-shadow:inset 0 0 0 10px #7D939D, inset 0 0 0 12px rgba(0,0,0,.08)}
-.volet::before{content:"";position:absolute;left:18px;right:18px;top:22%;height:6px;background:#3C4A50;border-radius:3px;box-shadow:0 calc(56svh) 0 #3C4A50}
-.volet-g{left:0;transform-origin:left center;animation:ouvreG 1.8s cubic-bezier(.6,0,.25,1) .4s forwards}
-.volet-d{right:0;transform-origin:right center;animation:ouvreD 1.8s cubic-bezier(.6,0,.25,1) .4s forwards}
-@keyframes ouvreG{to{transform:rotateY(-104deg);visibility:hidden}}
-@keyframes ouvreD{to{transform:rotateY(104deg);visibility:hidden}}
-@keyframes respire{to{transform:scale(1)}}
-.hero-txt{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:0 20px calc(28px + env(safe-area-inset-bottom))}
-.hero-txt .wrap>*{opacity:0;transform:translateY(18px);animation:monte .9s var(--ease) forwards}
-.hero-txt .lieu-tag{animation-delay:1.55s}
-.hero-txt h1{animation-delay:1.65s}
-.hero-txt .hero-actions{animation-delay:1.85s}
-@keyframes monte{to{opacity:1;transform:none}}
-.lieu-tag{display:inline-flex;gap:8px;align-items:center;font-size:15px;font-weight:500;
-  background:rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:7px 14px 7px 10px;border-radius:99px}
-.hero h1{font-size:clamp(46px,13vw,104px);line-height:.92;font-weight:750;letter-spacing:-.035em;font-variation-settings:'wdth' 78;margin:16px 0 22px;max-width:9.5ch}
-.hero-actions{display:flex;gap:10px}
-.hero-actions .btn{flex:1;justify-content:center;max-width:220px;white-space:nowrap;padding:15px 14px}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 20px;border-radius:99px;font-family:inherit;font-weight:600;font-size:16px;line-height:1;text-decoration:none;border:0;cursor:pointer;transition:transform .2s var(--ease),background .2s}
-.btn:active{transform:scale(.97)}
-.btn-ocre{background:var(--ocre);color:var(--encre)}
-.btn-verre{background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+/* Barre de navigation : en bas sur téléphone, en haut sur ordinateur */
+.barre{position:fixed;z-index:20;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--trait);padding-bottom:env(safe-area-inset-bottom)}
+.barre .l{display:flex;padding:0 6px}
+.barre a,.barre button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 2px 11px;font-size:13px;font-weight:600;color:var(--gris);text-decoration:none;position:relative}
+.barre a[aria-current]{color:var(--canal)}
+.barre a[aria-current]::before{content:"";position:absolute;top:-1px;left:22%;right:22%;height:3px;background:var(--canal);border-radius:0 0 3px 3px}
 
-/* ---------- Navigation ---------- */
-.nav{position:sticky;top:0;z-index:50;background:rgba(242,245,245,.88);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--trait)}
-.nav-in{position:relative;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;max-width:760px;margin:0 auto;padding:10px 16px}
-.nav-in::-webkit-scrollbar{display:none}
-.nav a{position:relative;z-index:1;flex:none;padding:9px 15px;border-radius:99px;font-weight:550;font-size:15px;text-decoration:none;color:var(--doux);transition:color .3s}
-.nav a.actif{color:#fff}
-.nav-pastille{position:absolute;left:0;top:10px;height:calc(100% - 20px);border-radius:99px;background:var(--encre);transition:transform .45s var(--ease),width .45s var(--ease);will-change:transform}
+/* Ouverture */
+.une{position:relative;height:min(74svh,640px);min-height:430px;color:#fff;overflow:hidden}
+.une img{position:absolute;inset:0}
+.une::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,49,59,.1) 35%,rgba(16,49,59,.86))}
+.une .l{position:absolute;z-index:1;left:0;right:0;bottom:104px}
+.une p{font-size:18px;margin-top:10px}
 
-/* ---------- Sections ---------- */
-section{--teinte:var(--fond);--accent:var(--canal);--titre:var(--encre);padding:64px 0 56px;scroll-margin-top:58px;background:var(--teinte);box-shadow:0 0 0 100vmax var(--teinte);clip-path:inset(0 -100vmax)}
-#arrivee{--teinte:#E2F0F1;--accent:#0F6F7C;--titre:#0C5560}
-#logement{--teinte:#FDEADB;--accent:#C2622D;--titre:#9C4A1E}
-#depart{--teinte:#E3F0E5;--accent:#3A8456;--titre:#2C6842}
-#quartier{--teinte:#FCEFD2;--accent:#B0700A;--titre:#8A5600}
-#adresses{--teinte:#F9E2D9;--accent:#C9461D;--titre:#A0381A}
-#activites{--teinte:#E9E6F3;--accent:#6B5AA0;--titre:#4E3F82}
-#urgences{--teinte:#FFFFFF;--accent:#C9461D;--titre:var(--encre)}
-#urgences .urg a,#urgences .bloc{background:#FBEDE7}
-#contact{--teinte:#14323B;--titre:#FFFFFF}
-h2{color:var(--titre);font-size:clamp(34px,8vw,52px);line-height:1;font-weight:720;letter-spacing:-.03em;font-variation-settings:'wdth' 82;margin-bottom:22px}
-h3{font-size:20px;font-weight:650;letter-spacing:-.01em;margin-bottom:6px}
-.intro{color:var(--doux);max-width:58ch;margin:-8px 0 24px}
-.bloc{background:var(--blanc);border-radius:var(--r-l);padding:24px;margin-bottom:14px}
-.bloc p+p{margin-top:8px}
-.muted{color:var(--doux)}
+/* Aujourd'hui */
+.jour{position:relative;z-index:2;margin-top:-76px;background:var(--canal);color:#fff;border-radius:20px;padding:22px 22px 12px}
+.jour h2{font-size:25px;margin-bottom:8px}
+.jour li{display:flex;gap:13px;align-items:center;padding:12px 0;border-top:1px solid rgba(255,255,255,.22);list-style:none;line-height:1.35}
+.jour strong{display:block;font-weight:660}
+.jour li .i{color:var(--ocre)}
+.jour small{font-size:15px;color:#D5E8EB}
+.gestes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 0}
+.gestes>*{display:flex;flex-direction:column;gap:9px;align-items:flex-start;padding:15px 14px;border-radius:14px;background:#fff;border:1px solid var(--trait);font-weight:640;font-size:15px;line-height:1.2;text-decoration:none}
+.gestes .i{color:var(--canal)}.gestes>:first-child{background:var(--ocre);border-color:var(--ocre)}.gestes>:first-child .i{color:var(--encre)}
 
-/* Billet arrivée / départ */
-.billet{display:grid;grid-template-columns:1fr auto 1fr;background:var(--encre);color:#fff;border-radius:var(--r-l);margin-bottom:14px;overflow:hidden}
-.billet>div{padding:22px 22px 24px}
-.billet small{display:block;font-size:15px;color:#A9C3C9;margin-bottom:4px}
-.billet strong{display:block;font-size:clamp(40px,11vw,58px);line-height:1;font-weight:700;letter-spacing:-.03em;font-variation-settings:'wdth' 80}
-.billet span{display:block;margin-top:10px;font-size:15px;color:#D6E3E6;line-height:1.4}
-.perfo{width:0;border-left:2px dashed rgba(255,255,255,.28);margin:16px 0;position:relative}
-.perfo::before,.perfo::after{content:"";position:absolute;left:-12px;width:22px;height:22px;border-radius:50%;background:var(--teinte)}
-.perfo::before{top:-28px}.perfo::after{bottom:-28px}
-.billet .depart strong{color:var(--ocre)}
+.vue{padding-bottom:56px}
+.vue:not(#sejour){padding-top:calc(30px + env(safe-area-inset-top))}
+.tete{margin-bottom:22px}
+.tete p{margin-top:8px;max-width:52ch}
+.part{margin-top:44px;scroll-margin-top:20px}
+.part>h2{margin-bottom:16px}
 
-.adresse{display:grid;gap:0;background:var(--blanc);border-radius:var(--r-l);overflow:hidden;margin-bottom:14px}
-.adresse iframe{width:100%;height:230px;border:0;display:block;filter:saturate(.85)}
-.adresse-txt{padding:20px 24px 24px}
-.adresse-txt .rue{font-size:24px;font-weight:650;letter-spacing:-.015em;line-height:1.2}
-.pied{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:7px 12px;border-radius:99px;background:#FDF1D8;color:#7A4E00;font-weight:550;font-size:15px}
-.adresse .btn{margin-top:16px}
-.btn-encre{background:var(--encre);color:#fff}
+.heures{display:grid;grid-template-columns:1fr 1fr;background:var(--sable);border-radius:20px;padding:4px 22px}
+.heures div{padding:18px 0}.heures div+div{padding-left:20px;border-left:1px solid #EBD6AC}
+.heures b{display:block;font-size:clamp(38px,10vw,56px);line-height:1.05;letter-spacing:-.04em;font-weight:740}
+.chez{display:grid;gap:20px;margin-top:22px}
+.chez figure{border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+.chez .rue{font-size:25px;font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:99px;background:var(--encre);color:#fff;font-weight:650;font-size:16px;line-height:1.1;text-decoration:none;transition:background .2s}
+.btn:hover{background:var(--canal)}
+.btn.route{background:var(--ocre);color:var(--encre)}.btn.route:hover{background:#FFC65E}
+.btn.clair{background:var(--eau);color:var(--encre)}
+.puces{list-style:none;margin:16px 0 20px}
+.puces li{display:flex;gap:12px;padding:9px 0}.puces .i{color:var(--canal)}
 
-.lieux{display:grid;gap:8px}
-.lieu{display:flex;align-items:center;gap:14px;padding:15px 16px;border-radius:var(--r-m);background:var(--teinte);text-decoration:none;transition:background .2s}
-.lieu:hover{filter:brightness(.97)}
-.lieu .i{color:var(--accent)}
-.lieu-txt{flex:1;line-height:1.3}
-.lieu-txt strong{font-weight:600;display:block}
-.lieu-txt small{color:var(--doux);font-size:14px}
-.lieu-go{display:inline-flex;align-items:center;gap:4px;font-size:14px;font-weight:600;color:var(--accent);white-space:nowrap}
+.wifi{display:grid;gap:24px;background:var(--eau);border-radius:20px;padding:22px}
+.wifi dt{font-size:15px;color:var(--gris)}.wifi dd{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:20px;font-weight:680;word-break:break-all;margin-bottom:14px}
+.copie{flex:none;padding:9px 15px;border-radius:99px;background:#fff;font-size:15px;font-weight:640;color:var(--canal)}
+.copie.ok{background:var(--canal);color:#fff}
+.qr{background:#fff;border-radius:14px;padding:12px;width:168px;margin:auto}.qr svg{display:block;width:100%;height:auto}.qr p{font-size:14px;text-align:center;line-height:1.3;margin-top:6px}
 
-/* Règles */
-.regles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
-.regle{background:var(--blanc);border-radius:var(--r-m);padding:18px 12px;text-align:center;font-size:14px;font-weight:550;line-height:1.25}
-.regle .i{width:30px;height:30px;margin:0 auto 10px;display:block;color:var(--accent)}
-.regle small{display:block;font-weight:400;color:var(--doux);margin-top:3px}
-.liste{list-style:none;display:grid;gap:2px;margin-top:10px}
-.liste li{display:flex;gap:10px;align-items:baseline;padding:4px 0}
-.liste li::before{content:"";flex:none;width:7px;height:7px;border-radius:2px;background:var(--accent);transform:translateY(-2px)}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.duo .bloc{margin:0}
-.duo{margin-bottom:14px}
-.titre-ic{display:flex;align-items:center;gap:10px;margin-bottom:4px}
-.titre-ic .i{color:var(--accent)}
+details{border-top:1px solid var(--trait)}details:last-of-type{border-bottom:1px solid var(--trait)}
+summary{display:flex;justify-content:space-between;align-items:center;padding:17px 0;font-weight:670;font-size:18px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:10px;height:10px;border:solid var(--canal);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s var(--ease);margin-right:6px}
+details[open] summary::after{transform:rotate(-135deg)}
+details ul{padding:0 0 18px 20px}details li{padding:3px 0}details li::marker{color:var(--canal)}
 
-/* Check-list départ */
-.check{list-style:none;display:grid;gap:8px;margin-top:14px}
-.check label{display:flex;gap:14px;align-items:center;padding:14px 16px;border-radius:var(--r-m);background:var(--teinte);cursor:pointer;transition:background .25s}
-.check input{position:absolute;opacity:0;pointer-events:none}
-.case{flex:none;width:26px;height:26px;border-radius:8px;border:2px solid var(--volet);display:grid;place-items:center;transition:background .25s,border-color .25s,transform .25s var(--ease)}
-.case svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .35s var(--ease) .05s}
-.check input:checked+.case{background:var(--accent);border-color:var(--accent);transform:scale(1.08)}
-.check input:checked+.case svg{stroke-dashoffset:0}
-.check input:checked~.check-txt{color:var(--doux);text-decoration:line-through;text-decoration-color:rgba(91,113,121,.5)}
-.check input:focus-visible+.case{outline:3px solid var(--ocre);outline-offset:2px}
-.check label:has(input:checked){background:#D3E8D7}
-.progres{display:flex;align-items:center;gap:12px;margin-top:16px;font-size:15px;color:var(--doux)}
-.barre{flex:1;height:6px;border-radius:99px;background:var(--trait);overflow:hidden}
-.barre i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .5s var(--ease)}
-.merci{margin-top:16px;color:var(--accent);font-weight:550}
+/* Découvrir */
+.filtres{position:sticky;top:0;z-index:10;background:var(--fond);margin:0 -20px;padding:calc(12px + env(safe-area-inset-top)) 20px 12px 20px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.filtres::-webkit-scrollbar{display:none}
+.filtres button{flex:none;padding:10px 16px;border-radius:99px;border:1px solid var(--trait);background:#fff;font-weight:620;font-size:15px;line-height:1.2}
+.filtres button[aria-pressed=true]{background:var(--encre);border-color:var(--encre);color:#fff}
+.mur{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px}
+.lieu{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;color:#fff;background:var(--encre)}
+.lieu.grand{grid-column:1/-1;aspect-ratio:3/2}
+.lieu img{position:absolute;inset:0;transition:transform .6s var(--ease)}
+.lieu:hover img{transform:scale(1.03)}
+.lieu .ouvre{position:absolute;inset:0;width:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:14px 14px 58px;background:linear-gradient(180deg,transparent 22%,rgba(16,49,59,.88))}
+.lieu .ouvre:focus-visible{outline-offset:-5px;outline-color:#fff}
+.lieu .ouvre span{font-size:14px;line-height:1.3;margin-top:3px;color:#E5EFF1}
+.coeur{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#fff;color:var(--encre)}
+.lieu .coeur{position:absolute;top:10px;right:10px}
+.coeur[aria-pressed=true]{color:var(--brique)}.coeur[aria-pressed=true] .i{fill:currentColor}
+.coin{margin-top:34px;display:grid;gap:14px}
+.coin:first-child{margin-top:10px}
+.coin figure{position:relative;height:190px;border-radius:20px;overflow:hidden;color:#fff}
+.coin figcaption{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;background:linear-gradient(180deg,transparent 30%,rgba(16,49,59,.84))}
+.coin figcaption b{font-size:25px;letter-spacing:-.02em;line-height:1.15}.coin figcaption span{font-size:14px}
+.ligne{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--trait);min-height:66px}
+.ligne>.va{flex:1;padding:12px 0;text-decoration:none;display:block}
+.ligne small{display:block;font-size:15px;color:var(--gris)}
+.ligne>.i{color:var(--canal)}
+.ligne .coeur{background:var(--eau)}
+.vide{padding:40px 24px;text-align:center;background:var(--sable);border-radius:20px;margin-top:10px}.vide p{margin:8px auto 0;max-width:36ch}
+.fin{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
 
-/* Quartier */
-.semaine{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:16px 0 12px}
-.semaine span{aspect-ratio:1;max-height:52px;display:grid;place-items:center;border-radius:12px;background:var(--teinte);font-weight:600;color:#9AABB0;font-size:15px}
-.semaine span.ouvert{background:var(--ocre);color:var(--encre)}
-.horaire{font-size:15px;color:var(--doux)}
-.quartier{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.quartier .bloc{margin:0}
-.quartier .large{grid-column:1/-1}
-.ic-rond{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:14px}
-.ic-rond .i{width:24px;height:24px}
-.ic-ocre{background:#FDF1D8;color:#A06800}
-.ic-canal{background:#DDF0F1;color:var(--canal)}
-.ic-brique{background:#FBE5DC;color:var(--brique)}
-.dist{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:14px;font-weight:600;color:var(--accent)}
-.dist .i{width:18px;height:18px}
-.mini{display:grid;gap:10px;margin-top:12px}
-.mini div{padding-left:12px;border-left:3px solid var(--ocre)}
-.mini small{display:block;color:var(--doux);font-size:14px}
+.duo{display:grid;column-gap:40px}
+/* Bouton d'action, toujours visible */
+.itin{flex:none;display:inline-flex;align-items:center;gap:6px;padding:10px 14px 10px 10px;border-radius:99px;background:var(--ocre);color:var(--encre);font-weight:680;font-size:15px;line-height:1.1;text-decoration:none;white-space:nowrap;transition:background .2s}
+.itin:hover{background:#FFC65E}
+.itin .i{width:18px;height:18px}
+.itin.autre{background:var(--eau)}
+.ligne .itin+.coeur{margin-left:-6px}
+.lieu .itin{position:absolute;left:14px;bottom:14px;padding:8px 12px 8px 8px;font-size:14px}
+/* Pratique */
+.colonnes{display:grid;gap:36px}
+.colonnes h2{font-size:25px;margin-bottom:6px}
+.semaine{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:12px 0;max-width:420px}
+.semaine span{display:grid;place-items:center;height:44px;border-radius:10px;background:var(--eau);color:var(--gris);font-weight:600}
+.semaine .on{background:var(--ocre);color:var(--encre)}
+.semaine .auj{box-shadow:0 0 0 2px var(--fond),0 0 0 4px var(--encre)}
 
-/* Adresses : onglets */
-.onglets{display:inline-flex;position:relative;background:var(--blanc);border-radius:99px;padding:5px;margin-bottom:14px}
-.onglets button{position:relative;z-index:1;border:0;background:none;font-family:inherit;font-weight:600;font-size:16px;line-height:1;padding:12px 20px;border-radius:99px;color:var(--doux);cursor:pointer;transition:color .3s}
-.onglets button[aria-selected="true"]{color:#fff}
-.onglets .pastille{position:absolute;top:5px;bottom:5px;left:5px;border-radius:99px;background:var(--brique);transition:transform .45s var(--ease),width .45s var(--ease)}
-.carte{background:var(--blanc);border-radius:var(--r-l);overflow:hidden}
-.carte p{padding:18px 22px}
-.carte iframe{display:block;width:100%;height:420px;border:0}
-.carte[hidden]{display:none}
+/* Départ */
+.coches{list-style:none}
+.coches label{display:flex;gap:14px;align-items:center;padding:17px 0;border-bottom:1px solid var(--trait);cursor:pointer;font-size:18px;font-weight:560}
+.coches input{appearance:none;flex:none;width:28px;height:28px;border:2px solid var(--gris);border-radius:8px;display:grid;place-items:center;transition:background .2s;cursor:pointer}
+.coches input:checked{background:var(--canal);border-color:var(--canal)}
+.coches input:checked::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-2px)}
+.coches :checked+span{color:var(--gris);text-decoration:line-through}
+.avance{height:8px;border-radius:9px;background:var(--eau);overflow:hidden;margin:8px 0}.avance i{display:block;height:100%;width:0;background:var(--canal);transition:width .4s var(--ease)}
 
-/* Urgences */
-.urg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
-.urg a{display:block;text-decoration:none;background:var(--blanc);border-radius:var(--r-m);padding:16px 16px 18px;transition:transform .2s var(--ease)}
-.urg a:active{transform:scale(.97)}
-.urg strong{display:block;font-size:44px;line-height:1;font-weight:720;color:var(--brique);letter-spacing:-.03em;font-variation-settings:'wdth' 80}
-.urg span{display:block;font-weight:600;margin-top:8px}
-.urg small{display:block;color:var(--doux);font-size:13px;line-height:1.35;margin-top:4px}
+/* Fiche et aide */
+dialog{border:0;color:inherit;width:100%;max-width:560px;max-height:88svh;margin:auto auto 0;border-radius:24px 24px 0 0;overflow:auto;background:#fff}
+dialog::backdrop{background:rgba(16,49,59,.62)}
+dialog[open]{animation:monte .34s var(--ease)}
+@keyframes monte{from{transform:translateY(60px);opacity:0}}
+dialog .photo{height:270px}
+dialog .corps{padding:22px 22px calc(24px + env(safe-area-inset-bottom))}
+dialog .corps p{margin-top:8px}
+dialog .fermer{position:absolute;z-index:2;top:14px;right:14px;width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 1px var(--trait)}
+.credit{font-size:13px;color:var(--gris)}
+.sos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0 6px}
+.sos a{background:var(--eau);border-radius:14px;padding:12px;text-decoration:none;font-weight:620;font-size:15px}.sos b{display:block;font-size:34px;line-height:1.1;letter-spacing:-.03em}
+footer{border-top:1px solid var(--trait);padding:24px 0;font-size:15px;color:var(--gris)}
+footer details,footer details:last-of-type{border:0}footer summary{font-size:15px;padding:10px 0;font-weight:600;justify-content:flex-start;gap:12px}footer li{font-size:13px;overflow-wrap:anywhere}
 
-/* Contact */
-.contact{background:var(--ocre);color:var(--encre);border-radius:var(--r-l);padding:30px 24px;margin-bottom:14px}
-.contact h3{font-size:clamp(26px,6vw,34px);line-height:1.1;font-weight:700;letter-spacing:-.02em;font-variation-settings:'wdth' 85;max-width:16ch;margin-bottom:10px}
-.contact .actions{display:grid;gap:10px;margin-top:22px}
-.contact .btn{justify-content:space-between;padding:18px 20px;font-size:17px}
-.contact .btn span{display:flex;align-items:center;gap:10px}
-.contact .btn-blanc{background:rgba(255,255,255,.55);color:var(--encre)}
-.contact .plateformes{margin-top:18px;font-size:15px}
-
-footer{margin-top:-1px;padding:8px 20px calc(48px + env(safe-area-inset-bottom));text-align:center;color:#A9C3C9;font-size:14px;background:#14323B}
-footer strong{display:block;color:#fff;font-size:16px;margin-bottom:2px}
-
-@media (min-width:900px){
-  .hero::after{background:linear-gradient(90deg,rgba(20,50,59,.78) 0%,rgba(20,50,59,.35) 45%,rgba(20,50,59,0) 70%),linear-gradient(180deg,rgba(20,50,59,0) 55%,rgba(20,50,59,.6) 100%)}
-  .hero-txt{padding-bottom:64px}
+@media(min-width:800px){
+  body{padding-bottom:0;padding-top:64px}
+  .barre{top:0;bottom:auto;border:0;border-bottom:1px solid var(--trait)}
+  .barre .l{padding:0 20px;gap:6px;height:64px}
+  .barre a,.barre button{flex:none;flex-direction:row;gap:8px;font-size:16px;padding:0 16px}
+  .barre a[aria-current]::before{top:auto;bottom:-1px;left:16px;right:16px;border-radius:3px 3px 0 0}
+  .barre .aide{margin-left:auto;background:var(--eau);border-radius:99px;height:44px;align-self:center;color:var(--encre)}
+  .une{height:560px}.part{scroll-margin-top:88px}
+  .jour{padding:28px 30px 16px}.jour ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px}
+  .chez{grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+  .wifi{grid-template-columns:1fr auto;padding:30px;align-items:center}
+  .filtres{top:64px}
+  .mur{grid-template-columns:repeat(4,1fr);gap:16px}.lieu.grand{grid-column:span 2;aspect-ratio:auto}
+  .coin{grid-template-columns:1fr 1.3fr;gap:30px}.coin figure{height:auto;min-height:240px;max-height:420px}
+  .duo{grid-template-columns:1fr 1fr}
+  .colonnes{grid-template-columns:1fr 1fr;gap:44px 56px}
+  dialog{margin:auto;border-radius:24px}
 }
-@media (max-width:560px){
-  .lieu-go{font-size:0;gap:0;width:36px;height:36px;border-radius:50%;background:#fff;justify-content:center}
-  .lieu-go .i{width:18px;height:18px}
-  .regles{grid-template-columns:1fr 1fr}
-  .duo,.quartier{grid-template-columns:1fr}
-  .urg{grid-template-columns:1fr 1fr 1fr;gap:8px}
-  .urg a{padding:14px 12px 16px}
-  .urg strong{font-size:36px}
-  .urg small{display:none}
-  .billet>div{padding:20px 16px 22px}
-  .bloc{padding:20px}
-  .carte iframe{height:360px}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .volet{display:none}
-  .hero-photo,.hero-txt .wrap>*{animation:none;opacity:1;transform:none}
-  *,*::before,*::after{transition-duration:.01ms!important}
-}
-
-/* ---------- Ajouts multi-guides ---------- */
-#wifi{--teinte:#E4ECF0;--accent:#4C6A78;--titre:#34505D}
-.wifi{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
-.wifi-champ+.wifi-champ{margin-top:18px}
-.wifi-champ small{display:block;color:var(--doux);font-size:15px;margin-bottom:4px}
-.wifi-val{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.wifi-val code{font-family:inherit;font-size:22px;font-weight:650;letter-spacing:.01em;word-break:break-all;color:var(--encre)}
-.copier{display:inline-flex;align-items:center;gap:6px;border:0;cursor:pointer;font-family:inherit;font-weight:600;font-size:14px;padding:8px 12px;border-radius:99px;background:var(--teinte);color:var(--accent);transition:background .25s,color .25s,transform .2s var(--ease)}
-.copier:active{transform:scale(.95)}
-.copier.ok{background:var(--accent);color:#fff}
-.qr{width:168px;padding:12px;background:#fff;border-radius:var(--r-m);box-shadow:0 0 0 1px var(--trait)}
-.qr svg{display:block;width:100%;height:auto}
-.qr p{font-size:13px;color:var(--doux);text-align:center;margin-top:6px;line-height:1.3}
-.wifi-attente{font-size:18px;font-weight:600}
-.lieu-fixe{cursor:default}
-.lieu-fixe:hover{filter:none}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;background:var(--teinte);font-weight:600;font-size:15px}
-.chip .i{width:18px;height:18px;color:var(--accent)}
-.notes{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.notes .pied{margin-top:0}
-.important{margin-top:16px;padding:14px 16px;border-radius:var(--r-m);background:#FFF1E8;color:#7A3412;font-size:15px;line-height:1.45}
-.important strong{display:block;margin-bottom:2px}
-.ramassage{margin-top:18px}
-.ramassage h4{font-size:15px;font-weight:600;color:var(--doux)}
-.ramassage .semaine span{background:var(--teinte)}
-.ramassage .semaine span.ouvert{background:var(--accent);color:#fff}
-.extra{margin-top:16px;padding-top:16px;border-top:1px solid var(--trait)}
-@media (max-width:560px){
-  .wifi{grid-template-columns:1fr}
-  .qr{width:200px;margin:0 auto}
-}
-.insecable{white-space:nowrap}
-.boul{display:grid;gap:12px;margin-top:14px}
-.boul-item{background:var(--teinte);border-radius:var(--r-m);padding:16px 18px}
-.boul-tete{display:flex;flex-direction:column;gap:2px}
-.boul-tete strong{font-size:18px;font-weight:650}
-.boul-tete .dist{margin-top:0}
-.boul-item>.muted{margin-top:2px}
-.horaires{list-style:none;margin-top:10px;font-size:15px;line-height:1.5}
-.lien-itin{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:9px 14px;border-radius:99px;background:#fff;color:var(--accent);font-weight:600;font-size:14px;text-decoration:none}
-
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="s-clef" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l2 2M15 8l2 2"/></symbol>
+<symbol id="s-carte" viewBox="0 0 24 24"><path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2ZM9 4v14M15 6v14"/></symbol>
+<symbol id="s-sac" viewBox="0 0 24 24"><path d="M5 8h14l1 12H4ZM8 8a4 4 0 0 1 8 0"/></symbol>
+<symbol id="s-valise" viewBox="0 0 24 24"><path d="M5 8h14v11H5ZM9 8V4h6v4M9 12v3M15 12v3M8 19v2M16 19v2"/></symbol>
+<symbol id="s-aide" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+<symbol id="s-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.200-7-11.500A7 7 0 0 1 19 9.500C19 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+<symbol id="s-wifi" viewBox="0 0 24 24"><path d="M3 9a13 13 0 0 1 18 0M6 12.500a8.500 8.500 0 0 1 12 0M9 16a4 4 0 0 1 6 0M12 19.500v.01"/></symbol>
+<symbol id="s-pain" viewBox="0 0 24 24"><path d="M5 11a4 4 0 0 1 0-6h14a4 4 0 0 1 0 6v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1ZM9 11v4M15 11v4"/></symbol>
+<symbol id="s-bac" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></symbol>
+<symbol id="s-coeur" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9.500A4.300 4.300 0 0 1 12 7a4.300 4.300 0 0 1 8 2.500C20 15 12 20 12 20Z"/></symbol>
+<symbol id="s-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="s-auto" viewBox="0 0 24 24"><path d="M4 16v-5l2-5h12l2 5v5ZM4 11h16M6 16v2M18 16v2"/></symbol>
+<symbol id="s-marche" viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="m9 21 2-6 3 3v3M7 12l3-5 4 1 2 4M11 15l-1-5"/></symbol>
+<symbol id="s-pompe" viewBox="0 0 24 24"><path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h14M8 7h4v4H8ZM15 12h2a1 1 0 0 1 1 1v4a1.500 1.500 0 0 0 3 0V9l-3-3"/></symbol>
+<symbol id="s-eclair" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6Z"/></symbol>
+<symbol id="s-verre" viewBox="0 0 24 24"><path d="M7 3h10l-1 7a4 4 0 0 1-8 0ZM12 14v6M8 21h8"/></symbol>
+<symbol id="s-croix" viewBox="0 0 24 24"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/></symbol>
+<symbol id="s-mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3ZM3 7l9 6 9-6"/></symbol>
+<symbol id="s-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></symbol>
+</defs></svg>
 
-<header class="hero" id="accueil">
-  <div class="hero-photo" role="img" aria-label="Photo du logement et de ses environs" style="background-image:url('DSC08744.jpeg')"></div>
-  <div class="volet volet-g" aria-hidden="true"></div>
-  <div class="volet volet-d" aria-hidden="true"></div>
-  <div class="hero-txt">
-    <div class="wrap">
-      <span class="lieu-tag"><svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Quartier de l'Île, Martigues</span>
-      <h1>T2 Rue Brescon</h1>
-      <div class="hero-actions">
-        <a class="btn btn-ocre" href="https://www.google.com/maps/dir/?api=1&destination=17%20Rue%20Brescon%2C%2013500%20Martigues" target="_blank" rel="noopener"><svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Itinéraire</a>
-        <a class="btn btn-verre" href="tel:+33778902554"><svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg> Nous appeler</a>
-      </div>
+<nav class="barre" aria-label="Rubriques du guide"><div class="l">
+<a href="#sejour"><svg class="i"><use href="#s-clef"/></svg>Séjour</a>
+<a href="#decouvrir"><svg class="i"><use href="#s-carte"/></svg>Découvrir</a>
+<a href="#pratique"><svg class="i"><use href="#s-sac"/></svg>Pratique</a>
+<a href="#depart"><svg class="i"><use href="#s-valise"/></svg>Départ</a>
+<button class="aide" type="button" id="b-aide"><svg class="i"><use href="#s-aide"/></svg>Aide</button>
+</div></nav>
+
+<main>
+<div class="vue" id="sejour">
+  <header class="une"><img data-photo="une" alt="Bateaux et façades colorées au bord du canal à Martigues"><div class="l"><h1>T2<br>Rue Brescon</h1><p>Votre guide de séjour à Martigues</p></div></header>
+  <div class="l">
+    <section class="jour" aria-labelledby="t-jour"><h2 id="t-jour">Aujourd'hui</h2><ul id="jour"></ul></section>
+    <div class="gestes">
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=17%20Rue%20Brescon%2C%2013500%20Martigues" target="_blank" rel="noopener"><svg class="i"><use href="#s-pin"/></svg>Itinéraire</a>
+      <a href="#adresses"><svg class="i"><use href="#s-carte"/></svg>Restaurants</a>
+      <a href="tel:+33778902554"><svg class="i"><use href="#s-aide"/></svg>Nous appeler</a>
     </div>
+
+    <section class="part"><h2>Votre arrivée</h2>
+      <div class="heures"><div><span class="gris">Arrivée dès</span><b>15h00</b></div><div><span class="gris">Départ avant</span><b>11h00</b></div></div>
+      <div class="chez"><figure><img src="logement.jpg" alt="Façades colorées et barque au bord du canal, à Martigues"></figure>
+        <div><p class="rue">17 Rue Brescon<br>13500 Martigues</p><ul class="puces"><li><svg class="i"><use href="#s-clef"/></svg>Remise des clés en main propre</li><li><svg class="i"><use href="#s-marche"/></svg>Accès exclusivement à pied</li><li><svg class="i"><use href="#s-auto"/></svg>Plusieurs parkings à proximité</li></ul>
+          <p class="gris">Confirmez vos horaires sur Airbnb ou Booking.</p><div class="fin"><a class="btn route" href="https://www.google.com/maps/dir/?api=1&amp;destination=17%20Rue%20Brescon%2C%2013500%20Martigues" target="_blank" rel="noopener"><svg class="i"><use href="#s-pin"/></svg>Itinéraire vers le logement</a></div></div></div>
+    </section>
+    <section class="part" id="parking"><h2>Où se garer</h2><div class="duo" data-lignes="parking"></div></section>
+    
+
+        <section class="part" id="logement"><h2>Le logement</h2>
+      <details open><summary>Règles du logement</summary><ul><li>Non-fumeur</li><li>Pas de soirées ni d'événements</li><li>Animaux non autorisés</li><li>Calme de 22h à 8h, par respect du voisinage</li></ul></details>
+      <details><summary>Équipements</summary><ul><li>Électroménager</li><li>TV</li><li>Chauffage et climatisation</li></ul></details>
+      <details><summary>Sécurité</summary><ul><li>Détecteurs de fumée</li><li>Installations électriques conformes</li><li>Extincteur à disposition</li><li>Trousse de premiers secours</li><li>Numéros d'urgence affichés</li><li>Fenêtres et portes sécurisées</li></ul></details>
+    </section>
   </div>
-</header>
+</div>
 
-<nav class="nav" aria-label="Sections du guide">
-  <div class="nav-in">
-    <span class="nav-pastille" aria-hidden="true"></span>
-    <a href="#arrivee">Arrivée</a>
-    <a href="#logement">Le logement</a>
-    <a href="#depart">Départ</a>
-    <a href="#quartier">Quartier</a>
-    <a href="#adresses">Bonnes adresses</a>
-    <a href="#activites">Activités</a>
-    <a href="#urgences">Urgences</a>
-    <a href="#contact">Contact</a>
+<div class="vue" id="decouvrir" hidden><div class="l">
+  <div class="tete"><h2>Découvrir Martigues et ses alentours</h2><p class="gris">Gardez vos idées avec le cœur, puis retrouvez-les dans Mes envies.</p></div>
+  <div class="filtres" role="group" aria-label="Filtrer les idées"></div>
+  <div id="idees" aria-live="polite"></div>
+</div></div>
+
+<div class="vue" id="pratique" hidden><div class="l">
+  <div class="tete"><h2>Pratique</h2><p class="gris">Le quotidien autour du logement.</p></div>
+  <div class="colonnes">
+    <section><h2>Marché de Jonquières</h2><p class="gris">Parking Général Leclerc, le jeudi et le dimanche, de 8h00 à 13h00.</p><div class="semaine" data-jours="4,0" role="img" aria-label="Marché : jeudi, dimanche"></div><a class="itin" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parking%20G%C3%A9n%C3%A9ral%20Leclerc%2C%2013500%20Martigues" target="_blank" rel="noopener"><svg class="i"><use href="#s-pin"/></svg>Itinéraire</a></section>
+    <section><h2>Courses</h2><div data-lignes="courses"></div></section>
+    <section><h2>Essence</h2><div data-lignes="essence"></div></section>
+    <section><h2>Recharge électrique</h2><div data-lignes="bornes"></div><p class="gris" style="margin-top:12px;font-size:15px">Vérifiez la disponibilité des bornes avant de vous déplacer.</p></section>
+    <section><h2>Prendre un verre</h2><div data-lignes="verre"></div></section>
+    <section><h2>Office de tourisme</h2><div data-lignes="office"></div></section>
   </div>
-</nav>
+</div></div>
 
-<main class="wrap">
-
-  <section id="arrivee">
-    <h2>Arrivée</h2>
-    <div class="billet">
-      <div><small>Arrivée</small><strong>15h00</strong><span>À partir de. Remise des clés en main propre.</span></div>
-      <div class="perfo" aria-hidden="true"></div>
-      <div class="depart"><small>Départ</small><strong>11h00</strong><span>Au plus tard. Confirmez vos horaires sur Airbnb ou Booking.</span></div>
-    </div>
-
-    <div class="adresse">
-      <iframe src="https://www.google.com/maps?q=17%20Rue%20Brescon%2C%2013500%20Martigues&output=embed" title="Carte : 17 Rue Brescon, 13500 Martigues" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      <div class="adresse-txt">
-        <p class="muted">Appartement T2</p>
-        <p class="rue">17 Rue Brescon<br>13500 Martigues</p>
-        <div class="notes"><span class="pied"><svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="m9 21 2-6 3 3v3M7 12l3-5 4 1 2 4M11 15l-1-5"/></svg> Accès exclusivement à pied</span></div>
-        <a class="btn btn-encre" href="https://www.google.com/maps/dir/?api=1&destination=17%20Rue%20Brescon%2C%2013500%20Martigues" target="_blank" rel="noopener"><svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Ouvrir l'itinéraire</a>
-      </div>
-    </div>
-
-    <div class="bloc">
-      <div class="titre-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16V11l2-5h10l2 5v5M5 16h14M5 16v2M19 16v2"/><circle cx="8" cy="13" r="1"/><circle cx="16" cy="13" r="1"/></svg><h3>Où se garer</h3></div>
-      <p class="muted">Plusieurs parkings à proximité, terminez ensuite à pied.</p>
-      <div class="lieux" style="margin-top:16px">
-        <a class="lieu" href="https://www.google.com/maps/dir/?api=1&destination=M%C3%A9diath%C3%A8que%20Louis%20Aragon%2C%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Parking de la médiathèque</strong></span>
-          <span class="lieu-go">Itinéraire <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/dir/?api=1&destination=1%20Quai%20Lucien%20Toulmond%2C%2013500%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>1 Quai Lucien Toulmond</strong></span>
-          <span class="lieu-go">Itinéraire <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/dir/?api=1&destination=18%20Quai%20Kl%C3%A9ber%2C%2013500%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>18 Quai Kléber</strong></span>
-          <span class="lieu-go">Itinéraire <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/dir/?api=1&destination=52%20Quai%20G%C3%A9n%C3%A9ral%20Leclerc%2C%2013500%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>52 Quai Général Leclerc</strong></span>
-          <span class="lieu-go">Itinéraire <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="logement">
-    <h2>Le logement</h2>
-    <p class="intro">Quelques règles simples pour un séjour agréable, pour vous comme pour les voisins.</p>
-    <div class="regles">
-      <div class="regle"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15h13v3H3zM19 15v3M17 8c0 2 2 2 2 4M21 8c0 2-2 2-2 4"/><path d="m3 3 18 18"/></svg>Non-fumeur</div>
-      <div class="regle"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 9 7l8 8-13 5ZM14 4l1 2M19 9l2-1M17 3l-1 3"/></svg>Pas de soirées ni d'événements</div>
-      <div class="regle"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="9" r="1.6"/><circle cx="11" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="18" cy="10" r="1.6"/><path d="M8 17c0-3 2-5 4-5s4 2 4 5c0 2-2 2-4 2s-4 0-4-2Z"/><path d="m3 3 18 18"/></svg>Animaux non autorisés</div>
-      <div class="regle"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8 8 0 1 1 10 4a6.5 6.5 0 0 0 10 10Z"/></svg>Calme de 22h à 8h<small>Respect du voisinage</small></div>
-    </div>
-    <div class="duo">
-      <div class="bloc">
-        <div class="titre-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0V8ZM12 17v4"/></svg><h3>Équipements</h3></div>
-        <p class="muted">Merci de les utiliser avec soin.</p>
-        <ul class="liste"><li>Électroménager</li><li>TV</li><li>Chauffage et climatisation</li></ul>
-      </div>
-      <div class="bloc">
-        <div class="titre-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v6c0 4 3 7.5 7 9 4-1.5 7-5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><h3>Sécurité</h3></div>
-        <ul class="liste"><li>Détecteurs de fumée</li><li>Installations électriques conformes</li><li>Extincteur à disposition</li><li>Trousse de premiers secours</li><li>Numéros d'urgence affichés</li><li>Fenêtres et portes sécurisées</li></ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="depart">
-    <h2>Avant de partir</h2>
-    <div class="bloc">
-      <h3>Votre check-list</h3>
-      <p class="muted">Cochez au fur et à mesure, rien ne vous échappera.</p>
-      <ul class="check" id="check">
-        <li><label><input type="checkbox"><span class="case"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span><span class="check-txt">Regrouper les serviettes et, si possible, les draps</span></label></li>
-        <li><label><input type="checkbox"><span class="case"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span><span class="check-txt">Trier et jeter vos déchets</span></label></li>
-        <li><label><input type="checkbox"><span class="case"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span><span class="check-txt">Signaler toute anomalie ou dommage</span></label></li>
-        <li><label><input type="checkbox"><span class="case"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span><span class="check-txt">Fermer portes et fenêtres en partant</span></label></li>
-      </ul>
-      <div class="progres"><div class="barre"><i id="barre"></i></div><span id="compte">0 sur 4</span></div>
-    </div>
-
-    <div class="bloc">
-      <div class="titre-ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg><h3>Déchets et tri sélectif</h3></div>
-      <p class="muted">Séparez plastiques et cartons des ordures ménagères, et jetez-les dans les bacs prévus à cet effet.</p>
-      <div class="lieux" style="margin-top:16px">
-        <a class="lieu" href="https://www.google.com/maps/dir/?api=1&destination=9%20Quai%20Lucien%20Toulmond%2C%2013500%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Devant le restaurant Taj Mahal</strong><small>9 Quai Lucien Toulmond</small></span>
-          <span class="lieu-go">Itinéraire <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/dir/?api=1&destination=Place%20de%20la%20Lib%C3%A9ration%2C%2013500%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Place de la Libération</strong></span>
-          <span class="lieu-go">Itinéraire <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-      </div>
-      
-      
-      <p class="merci">Merci de participer au respect du cadre de vie.</p>
-    </div>
-  </section>
-
-  <section id="quartier">
-    <h2>Le quartier</h2>
-    <div class="quartier">
-      <div class="bloc large">
-        <div class="ic-rond ic-ocre"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11a4 4 0 0 1 0-6h14a4 4 0 0 1 0 6v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1Z"/><path d="M9 11v5M15 11v5"/></svg></div>
-        <h3>Boulangeries les plus proches</h3>
-        <div class="boul">
-          <div class="boul-item">
-            <div class="boul-tete"><strong>Au Fournil de l'Île</strong><span class="dist"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="m9 21 2-6 3 3v3M7 12l3-5 4 1 2 4M11 15l-1-5"/></svg> 2 min à pied</span></div>
-            <p class="muted">15 Rue de la République</p>
-            <ul class="horaires"><li>Lundi au samedi : 4h45 – 19h00</li><li>Fermé le dimanche</li></ul>
-            <a class="lien-itin" href="https://www.google.com/maps/dir/?api=1&destination=15%20Rue%20de%20la%20R%C3%A9publique%2C%2013500%20Martigues" target="_blank" rel="noopener"><svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Itinéraire</a>
-          </div>
-          <div class="boul-item">
-            <div class="boul-tete"><strong>Boulangerie La Rosa</strong><span class="dist"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="m9 21 2-6 3 3v3M7 12l3-5 4 1 2 4M11 15l-1-5"/></svg> 5 min à pied</span></div>
-            <p class="muted">43 Boulevard du 14 Juillet, à côté du Carrefour Contact</p>
-            <ul class="horaires"><li>Ouverte le dimanche</li></ul>
-            <a class="lien-itin" href="https://www.google.com/maps/dir/?api=1&destination=43%20Boulevard%20du%2014%20Juillet%2C%2013500%20Martigues" target="_blank" rel="noopener"><svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Itinéraire</a>
-          </div>
-        </div>
-      </div>
-      <div class="bloc large">
-        <div class="ic-rond ic-ocre"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c3-5 10-6 14 0-4 6-11 5-14 0Zm14 0 4-3v6l-4-3Z"/><circle cx="8" cy="11" r=".6"/></svg></div>
-        <h3>Marché de Jonquières</h3>
-        <p class="muted">Parking Général Leclerc, le jeudi et le dimanche matin.</p>
-        <div class="semaine" aria-label="Jours de marché : jeudi, dimanche">
-          <span>L</span><span>M</span><span>M</span><span class="ouvert">J</span><span>V</span><span>S</span><span class="ouvert">D</span>
-        </div>
-        <p class="horaire">De 8h00 à 13h00</p>
-        
-        
-      </div>
-      <div class="bloc">
-        <div class="ic-rond ic-canal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9 5 4h14l1 5M4 9v11h16V9M4 9h16M9 20v-6h6v6"/></svg></div>
-        <h3>Commerces</h3>
-        <p class="muted">De nombreuses boutiques rue de la République.</p>
-        <span class="dist"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="m9 21 2-6 3 3v3M7 12l3-5 4 1 2 4M11 15l-1-5"/></svg> 200 m</span>
-      </div>
-      <div class="bloc">
-        <div class="ic-rond ic-canal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.5 11h10L20 7H6.5"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg></div>
-        <h3>Carrefour Contact</h3>
-        <p class="muted">43 Boulevard du 14 Juillet. Vos courses sans prendre la voiture.</p>
-        <span class="dist"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="m9 21 2-6 3 3v3M7 12l3-5 4 1 2 4M11 15l-1-5"/></svg> 5 min</span>
-      </div>
-      <div class="bloc large">
-        <div class="ic-rond ic-brique"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l-1 7a4 4 0 0 1-8 0L7 3ZM12 14v6M8 21h8"/></svg></div>
-        <h3>Prendre un verre</h3>
-        <div class="mini">
-          <div><strong>Place de la Libération</strong><small>200 m à pied</small></div>
-          <div><strong>Esplanade des Belges, Jonquières</strong><small>5 minutes à pied</small></div>
-        </div>
-      </div>
-      <div class="bloc large" id="voiture">
-        <h3>Stations essence</h3>
-      <div class="lieux" style="margin-top:14px">
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Station-service%20Auchan%2C%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h14M8 7h4v4H8ZM15 12h2a1 1 0 0 1 1 1v4a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg>
-          <span class="lieu-txt"><strong>Station Auchan</strong><small>Centre commercial Auchan, Martigues</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Station-service%20rond-point%20Sainte-Anne%2C%2013500%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h14M8 7h4v4H8ZM15 12h2a1 1 0 0 1 1 1v4a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg>
-          <span class="lieu-txt"><strong>Station du rond-point Sainte-Anne</strong><small>Martigues</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-      </div>
-        <h3 style="margin-top:24px">Recharge électrique</h3>
-      <div class="lieux" style="margin-top:14px">
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=18%20Quai%20des%20Anglais%2C%2013500%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6Z"/></svg>
-          <span class="lieu-txt"><strong>Quai des Anglais</strong><small>18 Quai des Anglais, 24 kW</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Electra%2C%20All%C3%A9e%20Pablo%20Picasso%2C%2013500%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6Z"/></svg>
-          <span class="lieu-txt"><strong>Electra, recharge rapide</strong><small>Allée Pablo Picasso, jusqu'à 400 kW</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-      </div>
-        <p class="horaire" style="margin-top:14px">Vérifiez la disponibilité des bornes avant de vous déplacer.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="adresses">
-    <h2>Bonnes adresses</h2>
-    <div class="onglets" role="tablist" aria-label="Type d'adresses">
-      <span class="pastille" aria-hidden="true"></span>
-      <button role="tab" aria-selected="true" aria-controls="t-resto" id="b-resto">Restaurants</button>
-      <button role="tab" aria-selected="false" aria-controls="t-plage" id="b-plage" tabindex="-1">Plages</button>
-    </div>
-    <div class="carte" role="tabpanel" id="t-resto" aria-labelledby="b-resto">
-      <p class="muted">Nos restaurants préférés pour découvrir Martigues.</p>
-      <iframe data-src="https://www.google.com/maps/d/u/0/embed?mid=12xFUF41_OXiT4AqFyEsFgGqVKRf2TLc&ehbc=2E312F&noprof=1" title="Carte des restaurants recommandés" loading="lazy"></iframe>
-    </div>
-    <div class="carte" role="tabpanel" id="t-plage" aria-labelledby="b-plage" hidden>
-      <p class="muted">Les plus belles plages, à quelques minutes du logement.</p>
-      <iframe data-src="https://www.google.com/maps/d/u/0/embed?mid=1xoamd_uq0rHkUJQyay1lhB2PeNYSowM&ehbc=2E312F&noprof=1" title="Carte des plages à proximité" loading="lazy"></iframe>
-    </div>
-  </section>
-
-  <section id="activites">
-    <h2>Activités</h2>
-    <p class="intro">Nos idées de sorties à Martigues et aux alentours. Horaires et tarifs à vérifier avant de partir.</p>
-    <div class="bloc">
-      <h3>À Martigues</h3>
-      <div class="lieux" style="margin-top:14px">
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Miroir%20aux%20Oiseaux%2C%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Miroir aux Oiseaux et quartier de l'Île</strong><small>Balade à pied le long des canaux</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Mus%C3%A9e%20Ziem%2C%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Musée Ziem</strong><small>Peinture, entrée gratuite</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Galerie%20de%20l%27Histoire%2C%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Galerie de l'Histoire</strong><small>Martigues, de la préhistoire à nos jours</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Cin%C3%A9math%C3%A8que%20Gnidzaz%2C%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Cinémathèque Gnidzaz</strong><small>L'histoire du cinéma, idéal s'il pleut</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Office%20de%20Tourisme%20de%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Balade en bateau sur les canaux</strong><small>En saison, auprès de l'office de tourisme</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Office%20de%20Tourisme%20de%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Fort de Bouc</strong><small>Visite guidée en bateau, sur réservation à l'office de tourisme</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Parc%20de%20Figuerolles%2C%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Parc de Figuerolles</strong><small>130 ha au bord de l'étang de Berre, avec ferme pédagogique</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Indian%20Forest%2C%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Accrobranche Indian Forest</strong><small>Parcours dans les arbres, au parc de Figuerolles</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-      </div>
-    </div>
-    <div class="bloc">
-      <h3>Mer et Côte Bleue</h3>
-      <div class="lieux" style="margin-top:14px">
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Office%20de%20Tourisme%20de%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Les calanques en bateau</strong><small>Départ de Martigues, en saison, auprès de l'office de tourisme</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Water%20Sports%2013%2C%20La%20Couronne%2C%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Kayak et paddle</strong><small>Water Sports 13 à La Couronne, en saison</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Port%20de%20Carro%2C%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Plongée à Carro</strong><small>Baptêmes et sorties depuis le port</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Port%20de%20Carro%2C%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Sentier du littoral</strong><small>Randonnée côtière depuis le port de Carro</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Plage%20du%20Cap%20Rousset%2C%20Carry-le-Rouet" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Sentier sous-marin de Carry-le-Rouet</strong><small>Masque et tuba, visites guidées gratuites en juillet et août, sur réservation</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-      </div>
-    </div>
-    <div class="bloc">
-      <h3>Aux alentours</h3>
-      <div class="lieux" style="margin-top:14px">
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Site%20arch%C3%A9ologique%20de%20Saint-Blaise%2C%20Saint-Mitre-les-Remparts" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Saint-Mitre-les-Remparts</strong><small>Village fortifié et site archéologique de Saint-Blaise</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%89tang%20de%20l%27Olivier%2C%20Istres" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Istres</strong><small>Centre ancien et étang de l'Olivier</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Gare%20de%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Train de la Côte Bleue</strong><small>De Martigues à Marseille par le littoral, horaires sur SNCF Connect</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Miramas-le-Vieux" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Miramas-le-Vieux</strong><small>Village perché avec vue sur l'étang de Berre</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Vieux-Port%2C%20Marseille" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Marseille</strong><small>Vieux-Port, Mucem et Notre-Dame de la Garde</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Cours%20Mirabeau%2C%20Aix-en-Provence" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Aix-en-Provence</strong><small>Cours Mirabeau et vieille ville</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Ar%C3%A8nes%20d%27Arles" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Arles et la Camargue</strong><small>Arènes romaines, étangs et flamants roses</small></span>
-          <span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-      </div>
-    </div>
-    <div class="bloc" id="office">
-      <h3>Office de tourisme de Martigues</h3>
-      <p class="muted">Quai des Anglais, L'Île, 13500 Martigues</p>
-      <div class="lieux" style="margin-top:14px">
-        <a class="lieu" href="tel:+33442423110"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span class="lieu-txt"><strong>04 42 42 31 10</strong><small>Renseignements et réservations</small></span><span class="lieu-go">Appeler <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
-        <a class="lieu" href="https://www.google.com/maps/search/?api=1&amp;query=Office%20de%20Tourisme%20de%20Martigues%2C%20Quai%20des%20Anglais" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="lieu-txt"><strong>Itinéraire</strong><small>Quartier de l'Île</small></span><span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
-        <a class="lieu" href="https://www.martigues-tourisme.com/" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span class="lieu-txt"><strong>martigues-tourisme.com</strong><small>Horaires et agenda</small></span><span class="lieu-go">Voir <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
-      </div>
-    </div>
-  </section>
-
-  <section id="urgences">
-    <h2>Urgences</h2>
-    <div class="urg">
-      <a href="tel:112"><strong>112</strong><span>Urgences</span><small>Accident, malaise, danger. 24h/24.</small></a>
-      <a href="tel:18"><strong>18</strong><span>Pompiers</span><small>Incendie, accident domestique.</small></a>
-      <a href="tel:17"><strong>17</strong><span>Police</span><small>Vol, agression, trouble grave.</small></a>
-    </div>
-    <div class="lieux bloc">
-      <a class="lieu" href="https://www.3237.fr" target="_blank" rel="noopener">
-        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/></svg>
-        <span class="lieu-txt"><strong>Pharmacie de garde</strong><small>Sur 3237.fr</small></span>
-        <span class="lieu-go">Trouver <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-      </a>
-        <a class="lieu" href="https://www.google.com/maps/dir/?api=1&destination=Centre%20Hospitalier%20de%20Martigues" target="_blank" rel="noopener">
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-          <span class="lieu-txt"><strong>Centre hospitalier de Martigues</strong><small>Chemin de Paradis</small></span>
-          <span class="lieu-go">Itinéraire <svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-        </a>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <div class="contact">
-      <h3>Une question, un imprévu ? Nous sommes là.</h3>
-      <p>Nous répondons le plus rapidement possible, à chaque étape de votre séjour.</p>
-      <div class="actions">
-        <a class="btn btn-encre" href="tel:+33778902554"><span><svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg> 07 78 90 25 54</span>Appeler</a>
-        <a class="btn btn-blanc" href="mailto:contact@lazurprovencal.com"><span><svg class="i i-s" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> contact@lazurprovencal.com</span></a>
-      </div>
-      <p class="plateformes">Ou via la messagerie Airbnb ou Booking.com.</p>
-    </div>
-  </section>
-
+<div class="vue" id="depart" hidden><div class="l">
+  <div class="tete"><h2>Avant de partir</h2><p class="gris">Départ avant 11h00. Cochez au fur et à mesure.</p></div>
+  <div class="colonnes">
+    <section><div class="avance"><i></i></div><p class="gris" id="compte" aria-live="polite"></p>
+      <ul class="coches"><li><label><input type="checkbox"><span>Regrouper les serviettes et, si possible, les draps</span></label></li><li><label><input type="checkbox"><span>Trier et jeter vos déchets</span></label></li><li><label><input type="checkbox"><span>Signaler toute anomalie ou dommage</span></label></li><li><label><input type="checkbox"><span>Fermer portes et fenêtres en partant</span></label></li></ul></section>
+    <section><h2>Déchets et tri</h2><p>Séparez plastiques et cartons des ordures ménagères. Jetez-les dans les bacs prévus à cet effet.</p><div data-lignes="bacs" style="margin-top:12px"></div></section>
+  </div>
+</div></div>
 </main>
 
-<footer>
-  <strong>L'Azur Provençal</strong>
-  Conciergerie, Martigues, Provence-Alpes-Côte d'Azur
-</footer>
+<footer><div class="l"><strong>L'Azur Provençal</strong>, conciergerie à Martigues
+<details><summary>Crédits photos</summary><ul id="credits"></ul></details></div></footer>
+
+<dialog id="fiche" aria-labelledby="f-nom"><button class="fermer" type="button" aria-label="Fermer"><svg class="i"><use href="#s-x"/></svg></button><div class="photo"><img alt=""></div><div class="corps"><h2 id="f-nom"></h2><p id="f-txt"></p><p class="credit"></p><div class="fin"><a class="btn route" target="_blank" rel="noopener"><svg class="i"><use href="#s-pin"/></svg>Itinéraire</a><button class="btn clair" type="button" id="f-garde"></button></div></div></dialog>
+
+<dialog id="aide" aria-labelledby="a-titre"><button class="fermer" type="button" aria-label="Fermer"><svg class="i"><use href="#s-x"/></svg></button><div class="corps"><h2 id="a-titre" style="padding-right:56px">Une question, un imprévu ?</h2><p class="gris">Nous répondons le plus rapidement possible, aussi via la messagerie Airbnb ou Booking.</p>
+<div class="fin"><a class="btn" href="tel:+33778902554"><svg class="i"><use href="#s-aide"/></svg>07 78 90 25 54</a><a class="btn clair" href="mailto:contact@lazurprovencal.com"><svg class="i"><use href="#s-mail"/></svg>Nous écrire</a></div>
+<h3 style="margin-top:28px">En cas d'urgence</h3><div class="sos"><a href="tel:112"><b>112</b>Urgences</a><a href="tel:18"><b>18</b>Pompiers</a><a href="tel:17"><b>17</b>Police</a></div><div data-lignes="sante"></div></div></dialog>
 
 <script>
 (() => {
-  // Navigation : la pastille suit la section lue
-  const nav = document.querySelector('.nav-in');
-  const pastille = nav.querySelector('.nav-pastille');
-  const liens = [...nav.querySelectorAll('a')];
-  const sections = liens.map(a => document.querySelector(a.getAttribute('href')));
-  let actif = null;
-  function placer(a) {
-    if (!a) { pastille.style.width = '0'; return; }
-    pastille.style.width = a.offsetWidth + 'px';
-    pastille.style.transform = 'translateX(' + a.offsetLeft + 'px)';
-  }
-  function majNav() {
-    const y = window.scrollY + 120;
-    let courant = null;
-    sections.forEach((s, i) => { if (s.offsetTop <= y) courant = liens[i]; });
-    if (courant !== actif) {
-      liens.forEach(l => l.classList.toggle('actif', l === courant));
-      if (courant) courant.setAttribute('aria-current', 'true');
-      if (actif) actif.removeAttribute('aria-current');
-      actif = courant;
-      placer(courant);
-      if (courant) nav.scrollTo({ left: courant.offsetLeft - 16, behavior: 'smooth' });
-    }
-  }
-  window.addEventListener('scroll', majNav, { passive: true });
-  window.addEventListener('resize', () => placer(actif));
-  majNav();
+const PHOTOS = {"une": {"src": "photos/une.webp", "auteur": "Jorge Franganillo", "licence": "CC BY 4.0", "lien": "https://creativecommons.org/licenses/by/4.0", "source": "https://commons.wikimedia.org/wiki/File:Martigues_-_Quai_Brescon.jpg", "titre": "Martigues - Quai Brescon"}, "miroir": {"src": "photos/miroir.webp", "auteur": "Jorge Franganillo", "licence": "CC BY 4.0", "lien": "https://creativecommons.org/licenses/by/4.0", "source": "https://commons.wikimedia.org/wiki/File:Martigues_-_Quai_Brescon1.jpg", "titre": "Martigues - Quai Brescon1"}, "canaux": {"src": "photos/canaux.webp", "auteur": "Benjamin Smith", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Martigues_-_Fa%C3%A7ades_sur_l%27%C3%8Ele.jpg", "titre": "Martigues - Façades sur l'Île"}, "fort": {"src": "photos/fort.webp", "auteur": "Mimyriam", "licence": "CC BY-SA 3.0", "lien": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Vue_g%C3%A9n%C3%A9rale_du_Fort_de_Bouc,_Martigues,_France.jpg", "titre": "Vue générale du Fort de Bouc, Martigues, France"}, "calanques": {"src": "photos/calanques.webp", "auteur": "kallerna", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4te_Bleue.jpg", "titre": "Côte Bleue"}, "kayak": {"src": "photos/kayak.webp", "auteur": "Florian Pépellin", "licence": "CC BY-SA 3.0", "lien": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:La_Couronne_(Martigues).JPG", "titre": "La Couronne (Martigues)"}, "sousmarin": {"src": "photos/sousmarin.webp", "auteur": "Mathieu BROSSAIS", "licence": "CC BY 4.0", "lien": "https://creativecommons.org/licenses/by/4.0", "source": "https://commons.wikimedia.org/wiki/File:Promenade_du_bord_de_mer_%C3%A0_Carry-le-Rouet.jpg", "titre": "Promenade du bord de mer à Carry-le-Rouet"}, "stmitre": {"src": "photos/stmitre.webp", "auteur": "Celeda", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:St_Mitre-les-_Remparts,Bouches_du_Rhone,_France_porte_bien_son_nom_05.jpg", "titre": "St Mitre-les- Remparts,Bouches du Rhone, France porte bien son nom 05"}, "istres": {"src": "photos/istres.webp", "auteur": "Micka13", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Istres_-_Centre_ancien.jpg", "titre": "Istres - Centre ancien"}, "marseille": {"src": "photos/marseille.webp", "auteur": "Jordiferrer", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:2016_-_Le_Vieux_Port_09.jpg", "titre": "2016 - Le Vieux Port 09"}, "aix": {"src": "photos/aix.webp", "auteur": "Ladislaus Hoffner", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:2016_Aix-en-Provence_-_Le_cours_Mirabeau.jpg", "titre": "2016 Aix-en-Provence - Le cours Mirabeau"}, "camargue": {"src": "photos/camargue.webp", "auteur": "Giles Laurent", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:001_Greater_flamingo_in_flight_in_the_Camargue_Photo_by_Giles_Laurent.jpg", "titre": "001 Greater flamingo in flight in the Camargue Photo by Giles Laurent"}, "r-martigues": {"src": "photos/r-martigues.webp", "auteur": "Jorge Franganillo", "licence": "CC BY 4.0", "lien": "https://creativecommons.org/licenses/by/4.0", "source": "https://commons.wikimedia.org/wiki/File:Martigues_-_Place_Mirabeau1.jpg", "titre": "Martigues - Place Mirabeau1"}, "r-sausset": {"src": "photos/r-sausset.webp", "auteur": "Crayon13960", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Le_port_de_Sausset-les-Pins_lors_de_l%27oursinade.jpg", "titre": "Le port de Sausset-les-Pins lors de l'oursinade"}, "r-istres": {"src": "photos/r-istres.webp", "auteur": "Luk", "licence": "CC BY-SA 3.0", "lien": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Etang_de_l%27olivier_istres.jpg", "titre": "Etang de l'olivier istres"}, "p-berre": {"src": "photos/p-berre.webp", "auteur": "Micka13", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Plage_de_la_Romaniquette.jpg", "titre": "Plage de la Romaniquette"}, "littoral": {"src": "photos/littoral.webp", "auteur": "kallerna", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Plage_de_Carro_2.jpg", "titre": "Plage de Carro 2"}, "plongee": {"src": "photos/plongee.webp", "auteur": "Thérèse Gaigé", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Port_de_Carro_(Martigues,_13)_-_04.jpg", "titre": "Port de Carro Martigues 13 - 04"}, "r-carro": {"src": "photos/r-carro.webp", "auteur": "ydecaseneuve", "licence": "CC BY-SA 3.0", "lien": "https://creativecommons.org/licenses/by-sa/3.0/", "source": "https://commons.wikimedia.org/wiki/File:Port_de_p%C3%AAche_de_Carro_-_panoramio.jpg", "titre": "Port de pêche de Carro - panoramio"}, "p-carro": {"src": "photos/p-carro.webp", "auteur": "Clément Bardot", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:Plage_de_Carro.jpg", "titre": "Plage de Carro"}, "p-carry": {"src": "photos/sousmarin.webp", "auteur": "Mathieu BROSSAIS", "licence": "CC BY 4.0", "lien": "https://creativecommons.org/licenses/by/4.0", "source": "https://commons.wikimedia.org/wiki/File:Promenade_du_bord_de_mer_%C3%A0_Carry-le-Rouet.jpg", "titre": "Promenade du bord de mer à Carry-le-Rouet"}, "p-calanques": {"src": "photos/calanques.webp", "auteur": "kallerna", "licence": "CC BY-SA 4.0", "lien": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4te_Bleue.jpg", "titre": "Côte Bleue"}};
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const ic = n => `<svg class="i" aria-hidden="true"><use href="#s-${n}"/></svg>`;
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const lire = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const ecrire = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const maps = q => 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(q);
 
-  // Check-list de départ, mémorisée sur l'appareil
-  const cle = 'checklist-' + location.pathname;
-  const cases = [...document.querySelectorAll('#check input')];
-  let etat = [];
-  try { etat = JSON.parse(localStorage.getItem(cle)) || []; } catch (e) {}
-  cases.forEach((c, i) => { c.checked = !!etat[i]; c.addEventListener('change', maj); });
-  function maj() {
-    const n = cases.filter(c => c.checked).length;
-    document.getElementById('barre').style.width = (n / cases.length * 100) + '%';
-    document.getElementById('compte').textContent = n === cases.length ? 'Tout est prêt, bon retour !' : n + ' sur ' + cases.length;
-    try { localStorage.setItem(cle, JSON.stringify(cases.map(c => c.checked))); } catch (e) {}
-  }
-  maj();
+// type, id, photo, nom, accroche, detail, recherche Google Maps
+const A = [
+ ['voir','miroir','miroir',"Miroir aux Oiseaux","Les canaux du quartier de l'Île","Flânez à pied sur le quai Brescon et dans le quartier de l'Île, le long des canaux qui ont inspiré les peintres.","Miroir aux Oiseaux, Martigues"],
+ ['voir','ziem','ziem',"Musée Ziem","Peinture, entrée gratuite","Les marines de Félix Ziem, peintre de Venise et de Martigues, dans le quartier de Ferrières.","Musée Ziem, Martigues"],
+ ['voir','canaux','canaux',"Les canaux en bateau","En saison","Balade commentée au départ du centre-ville. Dates et réservation auprès de l'office de tourisme, 04 42 42 31 10.","Office de Tourisme de Martigues"],
+ ['voir','fort','fort',"Fort de Bouc","Visite guidée en bateau","On y accède en bateau, par le chenal de Caronte. Uniquement sur réservation à l'office de tourisme, 04 42 42 31 10.","Office de Tourisme de Martigues"],
+ ['voir','histoire','histoire',"Galerie de l'Histoire","De la préhistoire à nos jours","L'histoire de Martigues, à l'hôtel de ville.","Galerie de l'Histoire, Martigues"],
+ ['voir','cinema','cinema',"Cinémathèque Gnidzaz","Idéal s'il pleut","L'histoire du cinéma, des premières images animées à la 3D.","Cinémathèque Gnidzaz, Martigues"],
+ ['nature','calanques','calanques',"Les calanques en bateau","Au départ de Martigues, en saison","Sortie le long de la Côte Bleue. Dates et réservation auprès de l'office de tourisme, 04 42 42 31 10.","Office de Tourisme de Martigues"],
+ ['nature','littoral','littoral',"Sentier du littoral","Randonnée depuis Carro","Un sentier côtier au départ du port de Carro. L'été, l'accès peut être réglementé à cause du risque d'incendie.","Port de Carro, Martigues"],
+ ['nature','figuerolles','figuerolles',"Parc de Figuerolles","130 ha et une ferme pédagogique","Promenades au bord de l'étang de Berre et animaux de la ferme pour les enfants.","Parc de Figuerolles, Martigues"],
+ ['nature','indian','indian',"Accrobranche Indian Forest","Parcours dans les arbres","Au parc de Figuerolles, avec des parcours pour différents niveaux.","Indian Forest, Martigues"],
+ ['nature','kayak','kayak',"Kayak et paddle","À La Couronne, en saison","Location et sorties avec Water Sports 13, près du port des Tamaris.","Water Sports 13, La Couronne, Martigues"],
+ ['nature','plongee','plongee',"Plongée à Carro","Baptêmes et sorties","Départ depuis le port de Carro, avec les clubs locaux.","Port de Carro, Martigues"],
+ ['nature','sousmarin','sousmarin',"Sentier sous-marin","Carry-le-Rouet, juillet et août","Visites guidées gratuites avec masque et tuba, sur réservation auprès de l'office de tourisme de Martigues ou de Carry.","Plage du Cap Rousset, Carry-le-Rouet"],
+ ['nature','train','train',"Train de la Côte Bleue","De Martigues à Marseille","La ligne suit le littoral et ses calanques. Vérifiez les horaires sur SNCF Connect.","Gare de Martigues"],
+ ['voir','stmitre','stmitre',"Saint-Mitre-les-Remparts","Village fortifié","Un village dans ses remparts, et le site archéologique de Saint-Blaise à 4 km.","Saint-Mitre-les-Remparts"],
+ ['voir','istres','istres',"Istres","Centre ancien et étang de l'Olivier","Une balade dans la vieille ville, avec vue sur l'étang depuis la chapelle Saint-Sulpice.","Étang de l'Olivier, Istres"],
+ ['voir','miramas','miramas',"Miramas-le-Vieux","Village perché","Vue sur l'étang de Berre, vestiges du château et glacier.","Miramas-le-Vieux"],
+ ['voir','marseille','marseille',"Marseille","Vieux-Port, Mucem, Notre-Dame de la Garde","Une journée en ville, accessible aussi en train.","Vieux-Port, Marseille"],
+ ['voir','aix','aix',"Aix-en-Provence","Cours Mirabeau et vieille ville","Fontaines, marchés et hôtels particuliers.","Cours Mirabeau, Aix-en-Provence"],
+ ['nature','camargue','camargue',"Arles et la Camargue","Arènes et flamants roses","La ville romaine le matin, les étangs l'après-midi.","Arènes d'Arles"],
+].map(([type, id, photo, nom, court, txt, q]) => ({type, id, photo, nom, court, txt, url: maps(q)}));
 
-  // Onglets restaurants / plages, cartes chargées à la demande
-  const onglets = [...document.querySelectorAll('.onglets button')];
-  const pastilleO = document.querySelector('.onglets .pastille');
-  function charger(panneau) {
-    const f = panneau.querySelector('iframe[data-src]');
-    if (f) { f.src = f.dataset.src; f.removeAttribute('data-src'); }
-  }
-  function choisir(b) {
-    onglets.forEach(o => {
-      const on = o === b;
-      o.setAttribute('aria-selected', on);
-      o.tabIndex = on ? 0 : -1;
-      document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
-    });
-    pastilleO.style.width = b.offsetWidth + 'px';
-    pastilleO.style.transform = 'translateX(' + (b.offsetLeft - 5) + 'px)';
-    charger(document.getElementById(b.getAttribute('aria-controls')));
-  }
-  onglets.forEach((b, i) => {
-    b.addEventListener('click', () => choisir(b));
-    b.addEventListener('keydown', e => {
-      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-        const n = onglets[(i + (e.key === 'ArrowRight' ? 1 : -1) + onglets.length) % onglets.length];
-        n.focus(); choisir(n);
-      }
-    });
-  });
-  const vue = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) { choisir(onglets.find(o => o.getAttribute('aria-selected') === 'true')); vue.disconnect(); }
-  }), { rootMargin: '300px' });
-  vue.observe(document.getElementById('adresses'));
-  requestAnimationFrame(() => choisir(onglets[0]));
-})();
+const CASA = [43.4052, 5.0561];
+const km = (a, b) => { const r = Math.PI / 180, x = (b[1]-a[1])*r*Math.cos((a[0]+b[0])/2*r), y = (b[0]-a[0])*r; return Math.hypot(x, y) * 6371; };
+const dist = d => d < 1 ? Math.max(1, Math.round(d * 10)) * 100 + ' m' : (d < 10 ? d.toFixed(1).replace('.', ',') : Math.round(d)) + ' km';
+const G = [{"type": "resto", "nom": "Martigues", "photo": "r-martigues", "lieux": [["Bomba", 43.4062893, 5.0484176], ["Les Terrasses", 43.407375, 5.055218], ["Le Garage", 43.4015656, 5.0581509], ["Au Bureau", 43.4305252, 5.049103], ["Le Miroir", 43.405371, 5.055003], ["Ô D'ASIA", 43.4108944, 5.0290993], ["Bistrosia", 43.4293518, 5.0498147], ["Le Gusto", 43.4075543, 5.0532192], ["La Pignata", 43.407157, 5.051997], ["Casa PAZOLI", 43.4013972, 5.0554442]]}, {"type": "resto", "nom": "Carro et La Couronne", "photo": "r-carro", "lieux": [["Le Chalut", 43.3305809, 5.03882], ["À la Bonne Franquette", 43.3321554, 5.0427842], ["Chez Francine", 43.3326631, 5.0437776], ["U Spuntinu", 43.3331943, 5.0501842], ["Les Ombrelles", 43.3314278, 5.0727875]]}, {"type": "resto", "nom": "Vers Sausset-les-Pins", "photo": "r-sausset", "lieux": [["La Cabane de la Calanque Bleue", 43.332868, 5.0924903], ["La Cabane", 43.3311097, 5.1079025], ["Ba'o Terra", 43.329598, 5.111481], ["Enjoy-Sushi Côte Bleue", 43.329977, 5.1345031]]}, {"type": "resto", "nom": "Istres", "photo": "r-istres", "lieux": [["Les Heures Claires", 43.4965517, 4.999213], ["BōBō", 43.4970768, 4.9985141], ["Le 3.14", 43.4973792, 4.9981587]]}, {"type": "plage", "nom": "L'étang de Berre", "photo": "p-berre", "lieux": [["Plage de Ferrières", 43.4080902, 5.0573229], ["Plage de Massane", 43.4685284, 5.0207087], ["Plage de la Romaniquette", 43.5100606, 5.0002032]]}, {"type": "plage", "nom": "Carro et La Couronne", "photo": "p-carro", "lieux": [["Plage de Sainte-Croix", 43.3323292, 5.0701167], ["Plage du Verdon", 43.3324466, 5.050436], ["Plage de Carro", 43.331669, 5.0433217]]}, {"type": "plage", "nom": "Sausset et Carry", "photo": "p-carry", "lieux": [["Plage du Rouet", 43.3348362, 5.1750789], ["Crique du Sauvage", 43.3286, 5.1310538], ["La Queue de la Baleine", 43.3290598, 5.1128382]]}, {"type": "plage", "nom": "Les calanques", "photo": "p-calanques", "lieux": [["Calanque des Eaux Salées", 43.3325603, 5.1842195], ["Calanque du Jonquier", 43.336818, 5.253494], ["Port de Niolon", 43.3390628, 5.2577648]]}];
+const listes = G.flatMap(g => g.lieux.map(([nom, lat, lon]) => { const d = km(CASA, [lat, lon]);
+  return {type: g.type, coin: g.nom, id: g.type + '-' + nom, photo: g.photo, nom, d, court: 'À ' + dist(d), txt: `${g.nom}, à ${dist(d)} du logement à vol d'oiseau.`, url: maps(`${lat},${lon}`)}; }));
+const tous = new Map([...A, ...listes].map(x => [x.id, x]));
 
-// Copier le nom du réseau ou le mot de passe WiFi
-document.querySelectorAll('.copier').forEach(b => {
-  b.addEventListener('click', async () => {
-    const txt = b.dataset.copie;
-    try { await navigator.clipboard.writeText(txt); }
-    catch (e) {
-      const t = document.createElement('textarea'); t.value = txt; document.body.appendChild(t);
-      t.select(); try { document.execCommand('copy'); } catch (e2) {} t.remove();
-    }
-    const avant = b.querySelector('span').textContent;
-    b.classList.add('ok'); b.querySelector('span').textContent = 'Copié';
-    setTimeout(() => { b.classList.remove('ok'); b.querySelector('span').textContent = avant; }, 1800);
-  });
+/* Favoris */
+let envies = lire('envies-rue-brescon', []).filter(id => tous.has(id));
+const garde = id => envies.includes(id);
+function basculer(id) { envies = garde(id) ? envies.filter(x => x !== id) : [...envies, id]; ecrire('envies-rue-brescon', envies);
+  $$('[data-coeur]').forEach(b => b.setAttribute('aria-pressed', garde(b.dataset.coeur))); compteEnvies(); if (filtre === 'envies') dessiner(); }
+const action = (u, nom) => {
+  const [i, n, c] = u.startsWith('tel:') ? ['aide', 'Appeler', ' autre'] : u.includes('google.com/maps') ? ['pin', 'Itinéraire', ''] : ['info', 'Voir', ' autre'];
+  return `<a class="itin${c}" href="${u}"${u.startsWith('http') ? ' target="_blank" rel="noopener"' : ''} aria-label="${n} : ${esc(nom)}">${ic(i)}${n}</a>`;
+};
+const coeur = x => `<button class="coeur" type="button" data-coeur="${esc(x.id)}" aria-pressed="${garde(x.id)}" aria-label="Garder ${esc(x.nom)}">${ic('coeur')}</button>`;
+
+/* Découvrir */
+const F = [['tout','Tout'],['voir','À voir'],['nature','Mer et nature'],['resto','Restaurants'],['plage','Plages'],['envies','Mes envies']];
+let filtre = 'tout';
+$('.filtres').innerHTML = F.map(([k, n]) => `<button type="button" data-f="${k}">${n}</button>`).join('');
+function compteEnvies() { $('[data-f=envies]').textContent = 'Mes envies' + (envies.length ? ` (${envies.length})` : ''); }
+const img = (id, alt = '') => PHOTOS[id] ? `<img src="${PHOTOS[id].src}" alt="${esc(alt)}" loading="lazy">` : '';
+const tuile = (x, i) => `<article class="lieu${i % 5 === 0 ? ' grand' : ''}">${img(x.photo)}<button class="ouvre" type="button" data-fiche="${x.id}"><h3>${x.nom}</h3><span>${x.court}</span></button>${action(x.url, x.nom)}${coeur(x)}</article>`;
+const ligneL = x => `<div class="ligne"><button class="va" type="button" data-fiche="${esc(x.id)}"><strong>${esc(x.nom)}</strong><small>${x.court}</small></button>${action(x.url, x.nom)}${coeur(x)}</div>`;
+const mur = l => `<div class="mur">${l.map(tuile).join('')}</div>`;
+function coins(type) { return G.filter(g => g.type === type).map(g => `<section class="coin"><figure>${img(g.photo)}<figcaption><b>${g.nom}</b><span>${g.lieux.length} adresse${g.lieux.length > 1 ? 's' : ''}</span></figcaption></figure><div>${listes.filter(x => x.type === type && x.coin === g.nom).sort((a, b) => a.d - b.d).map(ligneL).join('')}</div></section>`).join(''); }
+const carteG = {resto:['https://www.google.com/maps/d/viewer?mid=12xFUF41_OXiT4AqFyEsFgGqVKRf2TLc','Voir tous les restaurants sur la carte'], plage:['https://www.google.com/maps/d/viewer?mid=1xoamd_uq0rHkUJQyay1lhB2PeNYSowM','Voir toutes les plages sur la carte']};
+function dessiner() {
+  $$('.filtres button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === filtre));
+  let h;
+  if (filtre === 'resto' || filtre === 'plage') h = coins(filtre) + `<div class="fin"><a class="btn" href="${carteG[filtre][0]}" target="_blank" rel="noopener">${ic('carte')}${carteG[filtre][1]}</a></div><p class="gris" style="margin-top:14px;font-size:15px">Distances à vol d'oiseau depuis le logement.</p>`;
+  else if (filtre === 'envies') { const l = envies.map(id => tous.get(id));
+    h = l.length ? l.map(ligneL).join('') + `<div class="fin"><button class="btn" type="button" id="partage">Envoyer ma liste</button></div>` : `<div class="vide"><h3>Votre liste est vide</h3><p>Touchez le cœur d'un lieu pour le retrouver ici.</p></div>`; }
+  else { const l = filtre === 'tout' ? A : A.filter(x => x.type === filtre), sans = l.filter(x => !PHOTOS[x.photo]);
+    h = mur(l.filter(x => PHOTOS[x.photo])) + (sans.length ? `<section class="part"><h2>Et aussi</h2><div class="duo">${sans.map(ligneL).join('')}</div></section>` : ''); }
+  $('#idees').innerHTML = h;
+}
+$('.filtres').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; filtre = b.dataset.f; dessiner(); b.scrollIntoView({inline: 'center', block: 'nearest'});
+  const y = $('.filtres').parentElement.offsetTop; if (scrollY > y + 200) scrollTo(0, $('.tete', $('#decouvrir')).offsetHeight + y); });
+
+/* Fiche */
+const fiche = $('#fiche'); let ouverte;
+const texteGarde = () => { $('#f-garde').innerHTML = ic('coeur') + (garde(ouverte.id) ? 'Retirer de mes envies' : 'Garder'); };
+function ouvrir(id) { const x = ouverte = tous.get(id), p = PHOTOS[x.photo]; $('#f-nom').textContent = x.nom; $('#f-txt').textContent = x.txt;
+  $('.photo', fiche).hidden = !p; if (p) { $('.photo img', fiche).src = p.src; }
+  $('.credit', fiche).textContent = p ? (x.coin ? 'Photo du secteur, ' : 'Photo : ') + p.auteur + ', ' + p.licence : ''; $('a.btn', fiche).href = x.url; texteGarde(); fiche.showModal(); fiche.scrollTop = 0; }
+$('#f-garde').onclick = () => { basculer(ouverte.id); texteGarde(); };
+$('#b-aide').onclick = () => $('#aide').showModal();
+$$('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d || e.target.closest('.fermer')) d.close(); }));
+
+async function copier(t) { try { await navigator.clipboard.writeText(t); } catch { const a = document.createElement('textarea'); a.value = t; document.body.append(a); a.select(); document.execCommand('copy'); a.remove(); } }
+document.addEventListener('click', async e => {
+  const c = e.target.closest('[data-coeur]'); if (c) return basculer(c.dataset.coeur);
+  const f = e.target.closest('[data-fiche]'); if (f) return ouvrir(f.dataset.fiche);
+  const k = e.target.closest('[data-copie]'); if (k) { await copier(k.dataset.copie); const s = $('span', k); k.dataset.nom ??= s.textContent; s.textContent = 'Copié'; k.classList.add('ok'); clearTimeout(k._t); k._t = setTimeout(() => { s.textContent = k.dataset.nom; k.classList.remove('ok'); }, 1800); }
+  if (e.target.closest('#partage')) { const t = 'Nos envies à Martigues :\n' + envies.map(id => '- ' + tous.get(id).nom).join('\n'); if (navigator.share) navigator.share({text: t}).catch(() => {}); else { await copier(t); $('#partage').textContent = 'Liste copiée'; } }
 });
 
+/* Pratique */
+const L = {
+ courses:[["pain", "Au Fournil de l'Île", "15 Rue de la République, 2 min à pied. Lundi au samedi 4h45 – 19h00, fermé le dimanche", "https://www.google.com/maps/dir/?api=1&destination=15%20Rue%20de%20la%20R%C3%A9publique%2C%2013500%20Martigues"], ["pain", "Boulangerie La Rosa", "43 Boulevard du 14 Juillet, 5 min à pied. Ouverte le dimanche", "https://www.google.com/maps/dir/?api=1&destination=43%20Boulevard%20du%2014%20Juillet%2C%2013500%20Martigues"], ["sac", "Carrefour Contact", "43 Boulevard du 14 Juillet, à 5 min", "https://www.google.com/maps/dir/?api=1&destination=43%20Boulevard%20du%2014%20Juillet%2C%2013500%20Martigues"], ["sac", "Boutiques", "Rue de la République, à 200 m", "https://www.google.com/maps/dir/?api=1&destination=Rue%20de%20la%20R%C3%A9publique%2C%2013500%20Martigues"]],
+ essence:[["pompe", "Station Auchan", "Centre commercial Auchan", "https://www.google.com/maps/dir/?api=1&destination=Station-service%20Auchan%2C%20Martigues"], ["pompe", "Station du rond-point Sainte-Anne", "Martigues", "https://www.google.com/maps/dir/?api=1&destination=Station-service%20rond-point%20Sainte-Anne%2C%2013500%20Martigues"]],
+ bornes:[["eclair", "Quai des Anglais", "18 Quai des Anglais, 24 kW", "https://www.google.com/maps/dir/?api=1&destination=18%20Quai%20des%20Anglais%2C%2013500%20Martigues"], ["eclair", "Electra, recharge rapide", "Allée Pablo Picasso, jusqu'à 400 kW", "https://www.google.com/maps/dir/?api=1&destination=Electra%2C%20All%C3%A9e%20Pablo%20Picasso%2C%2013500%20Martigues"]],
+ verre:[["verre", "Place de la Libération", "À 200 m à pied", "https://www.google.com/maps/dir/?api=1&destination=Place%20de%20la%20Lib%C3%A9ration%2C%20Martigues"], ["verre", "Esplanade des Belges", "Jonquières, 5 min à pied", "https://www.google.com/maps/dir/?api=1&destination=Esplanade%20des%20Belges%2C%20Martigues"]],
+ parking:[["auto", "Parking de la médiathèque", "Terminez ensuite à pied", "https://www.google.com/maps/dir/?api=1&destination=M%C3%A9diath%C3%A8que%20Louis%20Aragon%2C%20Martigues"], ["auto", "1 Quai Lucien Toulmond", "Terminez ensuite à pied", "https://www.google.com/maps/dir/?api=1&destination=1%20Quai%20Lucien%20Toulmond%2C%2013500%20Martigues"], ["auto", "18 Quai Kléber", "Terminez ensuite à pied", "https://www.google.com/maps/dir/?api=1&destination=18%20Quai%20Kl%C3%A9ber%2C%2013500%20Martigues"], ["auto", "52 Quai Général Leclerc", "Terminez ensuite à pied", "https://www.google.com/maps/dir/?api=1&destination=52%20Quai%20G%C3%A9n%C3%A9ral%20Leclerc%2C%2013500%20Martigues"]],
+ bacs:[["bac", "Devant le restaurant Taj Mahal", "9 Quai Lucien Toulmond", "https://www.google.com/maps/dir/?api=1&destination=9%20Quai%20Lucien%20Toulmond%2C%2013500%20Martigues"], ["bac", "Place de la Libération", "Bacs de tri et ordures ménagères", "https://www.google.com/maps/dir/?api=1&destination=Place%20de%20la%20Lib%C3%A9ration%2C%20Martigues"]],
+ office:[['pin','Office de tourisme de Martigues',"Quai des Anglais, quartier de l'Île",maps('Office de Tourisme de Martigues')],['aide','04 42 42 31 10','Renseignements et réservations','tel:+33442423110'],['info','martigues-tourisme.com','Horaires et agenda','https://www.martigues-tourisme.com/']],
+ sante:[['croix','Pharmacie de garde','Sur 3237.fr','https://www.3237.fr'],['pin','Centre hospitalier de Martigues','Chemin de Paradis',maps('Centre Hospitalier de Martigues')]]};
+$$('[data-lignes]').forEach(d => d.innerHTML = L[d.dataset.lignes].map(([i, n, s, u]) => `<div class="ligne">${ic(i)}<div class="va"><strong>${n}</strong><small>${s}</small></div>${u ? action(u, n) : ''}</div>`).join(''));
+
+/* Aujourd'hui, à l'heure de Martigues */
+const J = ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+const JOUR = {"pain": {"sub": "Au Fournil de l'Île, 2 min à pied", "h": {"1": [[4.75, 19]], "2": [[4.75, 19]], "3": [[4.75, 19]], "4": [[4.75, 19]], "5": [[4.75, 19]], "6": [[4.75, 19]]}, "ferme": {"0": "Le dimanche, allez à La Rosa, 43 Bd du 14 Juillet"}}, "marche": {"titre": "Marché de Jonquières", "txt": "Parking Général Leclerc, le jeudi et le dimanche, de 8h00 à 13h00.", "lieu": "Parking Général Leclerc, 13500 Martigues", "jours": [4, 0], "debut": 8, "fin": 13, "court": "Jonquières, parking Général Leclerc"}, "marche2": null, "bac": {"jours": null, "titre": "Où jeter vos déchets", "sub": "9 Quai Lucien Toulmond ou place de la Libération"}};
+function aujourdhui() {
+  const n = new Date(new Date().toLocaleString('en-US', {timeZone: 'Europe/Paris'})), j = n.getDay(), h = n.getHours() + n.getMinutes() / 60;
+  $('#t-jour').textContent = 'Aujourd\u2019hui, ' + J[j] + ' ' + n.getDate() + ' ' + n.toLocaleDateString('fr-FR', {month: 'long'});
+  const hm = x => Math.floor(x) + 'h' + String(Math.round(x % 1 * 60)).padStart(2, '0');
+  const prochain = (l, passe) => { for (let i = passe ? 1 : 0; i < 8; i++) if (l.includes((j + i) % 7)) return [i, J[(j + i) % 7], (j + i) % 7]; };
+  const quand = ([i, nom]) => i === 0 ? "aujourd'hui" : i === 1 ? 'demain' : nom;
+  const pain = p => { const l = p.h[j] || [], c = l.find(([a, b]) => h >= a && h < b), s = l.find(([a]) => h < a);
+    if (c) return ['pain', `Boulangerie ouverte jusqu'à ${hm(c[1])}`, p.sub];
+    if (s) return ['pain', `Boulangerie fermée, ouvre à ${hm(s[0])}`, p.sub];
+    const q = prochain(Object.keys(p.h).map(Number), true);
+    return ['pain', l.length ? `Boulangerie fermée, ouvre ${quand(q)} à ${hm(p.h[q[2]][0][0])}` : "Boulangerie fermée aujourd'hui", !l.length && p.ferme?.[j] || p.sub]; };
+  const marche = (m, nom) => { const on = m.jours.includes(j);
+    if (on && h < m.fin) return ['sac', m.debut === null ? nom + ' ce matin' : h >= m.debut ? `${nom} en cours, jusqu'à ${hm(m.fin)}` : `${nom} ce matin, dès ${hm(m.debut)}`, m.court];
+    return ['sac', m.jours.length === 7 ? `${nom} demain, dès ${hm(m.debut)}` : 'Prochain marché ' + quand(prochain(m.jours, on)), m.court]; };
+  const bac = b => { if (!b.jours) return b.titre && ['bac', b.titre, b.sub];
+    const p = prochain(b.jours, b.jours.includes(j) && h >= 8), d = b.detail[p[2]];
+    return ['bac', p[0] === 1 ? 'Poubelles à préparer ce soir' : 'Ramassage des poubelles ' + quand(p), d + (p[0] === 1 ? ', ramassage demain' : ', ' + b.sub.toLowerCase())]; };
+  const x = [JOUR.pain && pain(JOUR.pain), JOUR.marche && marche(JOUR.marche, 'Marché'), JOUR.marche2 && marche(JOUR.marche2, 'Marché aux poissons'), bac(JOUR.bac)].filter(Boolean);
+  $('#jour').innerHTML = x.map(([i, a, b]) => `<li>${ic(i)}<span><strong>${a}</strong><small>${b}</small></span></li>`).join('');
+  $$('.semaine').forEach(s => { const on = s.dataset.jours.split(',').map(Number); s.innerHTML = [1,2,3,4,5,6,0].map(d => `<span class="${on.includes(d) ? 'on' : ''}${d === j ? ' auj' : ''}">${J[d][0].toUpperCase()}</span>`).join(''); });
+}
+aujourdhui(); setInterval(aujourdhui, 60000);
+
+/* Départ */
+const cases = $$('.coches input'), etat = lire('depart-rue-brescon', []);
+function maj() { const n = cases.filter(c => c.checked).length; $('.avance i').style.width = n / cases.length * 100 + '%'; $('#compte').textContent = n === cases.length ? 'Tout est prêt, bon retour !' : `${n} sur ${cases.length}`; ecrire('depart-rue-brescon', cases.map(c => c.checked)); }
+cases.forEach((c, i) => { c.checked = !!etat[i]; c.onchange = maj; }); maj();
+
+/* Rubriques, avec les anciens liens du guide */
+const V = ['sejour','decouvrir','pratique','depart'], anciens = {wifi:'sejour',logement:'sejour',arrivee:'sejour',quartier:'pratique',adresses:'decouvrir',activites:'decouvrir',conseils:'pratique',parking:'sejour'};
+function aller() { const k = location.hash.slice(1);
+  if (k === 'contact' || k === 'urgences') $('#aide').open || $('#aide').showModal();
+  if (k === 'adresses') { filtre = 'resto'; dessiner(); }
+  const v = V.includes(k) ? k : anciens[k] || 'sejour';
+  V.forEach(x => $('#' + x).hidden = x !== v); $$('.barre a').forEach(a => a.hash === '#' + v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  if (['wifi','logement','parking'].includes(k) && $('#' + k)) $('#' + k).scrollIntoView(); else scrollTo(0, 0); }
+history.scrollRestoration = 'manual';
+addEventListener('hashchange', aller);
+$$('[data-photo]').forEach(i => PHOTOS[i.dataset.photo] && (i.src = PHOTOS[i.dataset.photo].src));
+$('#credits').innerHTML = [...new Map(Object.values(PHOTOS).map(p => [p.src, p])).values()].map(p => `<li><a href="${p.source}" target="_blank" rel="noopener">${esc(p.titre)}</a>, ${esc(p.auteur)}, ${p.lien ? `<a href="${p.lien}" target="_blank" rel="noopener">${p.licence}</a>` : p.licence}, recadrée</li>`).join('');
+compteEnvies(); dessiner(); aller();
+})();
 </script>
 </body>
 </html>
